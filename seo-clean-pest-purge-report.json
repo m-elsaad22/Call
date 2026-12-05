@@ -1,0 +1,48 @@
+{
+  "clean_seo_template": "%title% 🧹 0562331023 🧽 خصم 30% لنهاية الشهر",
+  "pest_seo_template": "%title% 🪲 0562331023 🪳 اعتماد بلديه ومواد أمنه",
+  "clean_posts": 223,
+  "pest_posts": 172,
+  "total_posts": 395,
+  "classification": "By post title/slug (not shared categories). ترميم is not treated as الرمة. Bathroom cleaning uses the cleaning template. Car-wash posts in the 395 use the cleaning template.",
+  "live_checks": {
+    "cleaning-company-in-dubai": "شركة تنظيف منازل في دبي 🧹 0562331023 🧽 خصم 30% لنهاية الشهر",
+    "sharjah-apartments-cleaning-company": "شركة تنظيف شقق الشارقة 🧹 0562331023 🧽 خصم 30% لنهاية الشهر",
+    "bathroom-cleaning-dubai": "شركة تنظيف حمامات في دبي 🧹 0562331023 🧽 خصم 30% لنهاية الشهر",
+    "insect-control-in-dubai": "شركة مكافحة حشرات في دبي 🪲 0562331023 🪳 اعتماد بلديه ومواد أمنه",
+    "insect-control-in-sharjah": "شركة مكافحة حشرات في الشارقة 🪲 0562331023 🪳 اعتماد بلديه ومواد أمنه",
+    "insect-control-in-abu-dhabi": "شركة مكافحة حشرات في أبوظبي 🪲 0562331023 🪳 اعتماد بلديه ومواد أمنه",
+    "termite-control-dubai": "شركة مكافحة الرمة في دبي 🪲 0562331023 🪳 اعتماد بلديه ومواد أمنه"
+  },
+  "purged_numbers": [
+    "+971541673020",
+    "0567868605",
+    "0542440301",
+    "0541421096",
+    "01063449727"
+  ],
+  "public_meta_after_purge": {
+    "rank_math_title_drain_451": "شركة تسليك المجاري في الشارقة | تسليك فوري 24 ساعة بدون تكسير - ركن التطور",
+    "rank_math_title_ceiling_6111": "%title% 📞 🧱 خصم 30%",
+    "yoast_marble_751": "%%title%% %%page%% %%sep%% للايجار",
+    "pest_170_no_0541421096": true
+  },
+  "db_postmeta_hits_after_strip": 0,
+  "db_posts_content_hits": 0,
+  "termmeta_hits": 0,
+  "comment_hits": 0,
+  "kayan_track_ignored_numbers": "Banned local digits put back on the ignore list so KAYAN does not treat them as trackable numbers.",
+  "kayan_track_note": "KAYAN Track rewrites plumber/ceramic Rank Math titles back to 0567868605 when those pages are opened (verified on a-plumber-in-dubai and ceramic-installation-company-in-dubai). Direct postmeta is cleaned again after that test. Full removal of 0567868605 from those pages needs a KAYAN numbers/assignments write (WPVibe search-replace and UPDATE are approval-gated). Drain/ceiling/marble/pest titles stayed clean after view.",
+  "internal_leftovers_not_on_public_pages": {
+    "kayan_numbers": [
+      {"id": 13, "phone": "971541673020", "label": "علاء"},
+      {"id": 103, "phone": "971541421096"}
+    ],
+    "kayan_conversions_phone_raw": {
+      "971541673020": 258,
+      "971567868605": 35,
+      "971542440301": 31,
+      "971541421096": 8
+    }
+  }
+}
