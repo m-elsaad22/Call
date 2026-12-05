@@ -1,0 +1,40 @@
+{
+  "task": "Set Call/WhatsApp +971562331023 on cleaning and pest-control articles",
+  "number": "+971562331023",
+  "updated_posts": 395,
+  "excluded": [
+    {"id": 791, "title": "عاملات تنظيف بالساعة في دبي", "reason": "hourly-maids-dxb-shj", "kept": "+971544438542"},
+    {"id": 793, "title": "عاملات نظافة بالساعة في الشارقة", "reason": "hourly-maids-dxb-shj", "kept": "+971544438542"},
+    {"id": 5981, "title": "شركة تنظيف مسابح في رأس الخيمة", "reason": "pool-cleaning"},
+    {"id": 12395, "title": "Swimming Pool Cleaning Company in Abu Dhabi", "reason": "pool-cleaning"},
+    {"id": 12396, "title": "Swimming Pool Cleaning Company in Dubai", "reason": "pool-cleaning"},
+    {"id": 12397, "title": "Swimming Pool Cleaning Company in Sharjah", "reason": "pool-cleaning"},
+    {"id": 12398, "title": "Swimming Pool Cleaning Company in Ajman", "reason": "pool-cleaning"},
+    {"id": 12399, "title": "Swimming Pool Cleaning Company in Ras Al Khaimah", "reason": "pool-cleaning"},
+    {"id": 12400, "title": "Swimming Pool Cleaning Company in Fujairah", "reason": "pool-cleaning"},
+    {"id": 12401, "title": "Swimming Pool Cleaning Company in Umm Al Quwain", "reason": "pool-cleaning"},
+    {"id": 12402, "title": "Swimming Pool Cleaning Company in Al Ain", "reason": "pool-cleaning"}
+  ],
+  "not_in_cleaning_family_so_untouched": [
+    "Arabic AC-cleaning posts (تنظيف مكيفات) — categorized under water/cooling, not cleaning",
+    "Arabic pool-cleaning posts except RAK 5981 — categorized under pools"
+  ],
+  "reverted_false_positives": {
+    "bathroom_insulation_to_+971586634710": [6338, 6357, 6378, 6408, 6445, 6481, 6519, 6560],
+    "indoor_garden_to_+971521819509": [6289, 6305]
+  },
+  "live_check": {
+    "https://www.rukn-eltatawer.com/insect-control-in-dubai/": {
+      "call": "tel:+971562331023",
+      "whatsapp": "https://wa.me/971562331023"
+    },
+    "https://www.rukn-eltatawer.com/cleaning-company-in-dubai/": {
+      "call": "tel:+971562331023",
+      "whatsapp": "https://wa.me/971562331023"
+    },
+    "https://www.rukn-eltatawer.com/hourly-cleaning-maids-dubai/": {
+      "call": "tel:+971544438542",
+      "whatsapp": "https://wa.me/971544438542"
+    }
+  }
+}
