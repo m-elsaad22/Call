@@ -5,8 +5,10 @@ Usage:
   python3 tools/connect_rukn.py
   python3 tools/connect_rukn.py --out live/connection-snapshot.json
 
-Optional authenticated WP Vibe read (Application Password):
-  RUKN_WP_USER=admin RUKN_WP_APP_PASSWORD='xxxx xxxx ...' python3 tools/connect_rukn.py
+Optional authenticated WP Vibe read (Application Password). First match wins:
+  WP_USER / WP_APP_PASS
+  WPVIBE_USER / WPVIBE_PASS
+  RUKN_WP_USER / RUKN_WP_APP_PASSWORD
 """
 
 from __future__ import annotations
@@ -225,7 +227,7 @@ def connect(user: str | None = None, password: str | None = None) -> dict[str, A
             "rest_status": rest_index["status"],
             "wpvibe": vibe_ping.get("data") or vibe_health.get("data"),
             "wpvibe_health_ok": vibe_health["ok"],
-            "application_passwords_hint": "Set RUKN_WP_USER and RUKN_WP_APP_PASSWORD for WP Vibe site-info.",
+            "application_passwords_hint": "Set WP_USER + WP_APP_PASS (or WPVIBE_*/RUKN_WP_*) for WP Vibe site-info.",
         },
         "call": {
             "dni": dni.get("data"),
@@ -319,8 +321,18 @@ def main() -> int:
     parser.add_argument("--out", default="live/connection-snapshot.json", help="Snapshot JSON path")
     args = parser.parse_args()
 
-    user = os.environ.get("RUKN_WP_USER") or None
-    password = os.environ.get("RUKN_WP_APP_PASSWORD") or None
+    user = (
+        os.environ.get("WP_USER")
+        or os.environ.get("WPVIBE_USER")
+        or os.environ.get("RUKN_WP_USER")
+        or None
+    )
+    password = (
+        os.environ.get("WP_APP_PASS")
+        or os.environ.get("WPVIBE_PASS")
+        or os.environ.get("RUKN_WP_APP_PASSWORD")
+        or None
+    )
     snapshot = connect(user=user, password=password)
 
     out_path = args.out
