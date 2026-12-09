@@ -1,0 +1,17 @@
+{
+  "task": "Rewrite remaining pergola, wooden arbor, and stone-pathway pages that still used the garden clone",
+  "rule": "Do not edit articles already at 1000+ words unless the body does not match the service",
+  "published_at": "2026-12-09",
+  "skipped": "On-topic garden pages still using the garden template (grass, irrigation, landscaping, seating, roof/indoor gardens) were left because the body matches the service. Leak-detection, roof-insulation, and drain company posts were not touched.",
+  "rewritten": {
+    "pergola": 8,
+    "wooden_arbor": 8,
+    "stone_pathway": 8
+  },
+  "notes": [
+    "All 24 were under 1000 words and used landscaping irrigation copy on structure/paving work",
+    "RAK pergola and Dubai arbor (previous short unique drafts) were expanded because they were well under 1000 words",
+    "No shared 12-word window across the 24 bodies",
+    "Existing Call/WhatsApp numbers kept; Abu Dhabi and Al Ain still use +971521819509 on call-section only where it already existed"
+  ]
+}
