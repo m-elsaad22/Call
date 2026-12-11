@@ -1,0 +1,2058 @@
+{
+  "task": "Replace +971562331023 on cleaning vs pest Call/WhatsApp/SEO titles",
+  "purged": [
+    "+971562331023",
+    "0562331023",
+    "562331023"
+  ],
+  "cleaning": {
+    "call_whatsapp": "+971552258890",
+    "seo_local": "0552258890",
+    "posts": 194
+  },
+  "pest_birds_pigeon_disinfection": {
+    "call_whatsapp": "+971509551737",
+    "seo_local": "0509551737",
+    "posts": 188
+  },
+  "purged_no_new_number": {
+    "reason": "car wash/polish and bathroom renovation — old number removed, new service numbers not added",
+    "posts": 13,
+    "items": [
+      {
+        "id": 3066,
+        "slug": "mobile-car-wash-in-abu-dhabi",
+        "title": "شركة غسيل سيارات متنقل في أبوظبي"
+      },
+      {
+        "id": 6596,
+        "slug": "bathroom-renovation-abu-dhabi",
+        "title": "شركة ترميم حمامات في أبوظبي"
+      },
+      {
+        "id": 6621,
+        "slug": "bathroom-renovation-dubai",
+        "title": "شركة ترميم حمامات في دبي"
+      },
+      {
+        "id": 6645,
+        "slug": "bathroom-renovation-sharjah",
+        "title": "شركة ترميم حمامات في الشارقة"
+      },
+      {
+        "id": 6665,
+        "slug": "bathroom-renovation-ajman",
+        "title": "شركة ترميم حمامات في عجمان"
+      },
+      {
+        "id": 6682,
+        "slug": "bathroom-renovation-ras-al-khaimah",
+        "title": "شركة ترميم حمامات في رأس الخيمة"
+      },
+      {
+        "id": 6705,
+        "slug": "bathroom-renovation-fujairah",
+        "title": "شركة ترميم حمامات في الفجيرة"
+      },
+      {
+        "id": 6726,
+        "slug": "bathroom-renovation-umm-al-quwain",
+        "title": "شركة ترميم حمامات في أم القيوين"
+      },
+      {
+        "id": 6744,
+        "slug": "bathroom-renovation-al-ain",
+        "title": "شركة ترميم حمامات في العين"
+      },
+      {
+        "id": 8532,
+        "slug": "steam-car-wash-abu-dhabi",
+        "title": "شركة غسيل سيارات بالبخار في أبوظبي – ركن التطور"
+      },
+      {
+        "id": 8533,
+        "slug": "car-polishing-abu-dhabi",
+        "title": "شركة تلميع سيارات في أبوظبي - ركن التطور"
+      },
+      {
+        "id": 8564,
+        "slug": "steam-car-wash-dubai",
+        "title": "غسيل سيارات بالبخار في دبي"
+      },
+      {
+        "id": 12716,
+        "slug": "mobile-car-wash-dubai",
+        "title": "غسيل سيارات متنقل في دبي"
+      }
+    ]
+  },
+  "untouched": [
+    {
+      "id": 791,
+      "slug": "hourly-cleaning-maids-dubai",
+      "kept": "+971544438542"
+    },
+    {
+      "id": 793,
+      "slug": "hourly-cleaning-maids-sharjah",
+      "kept_call": "+971567925243",
+      "kept_wa": "+971544438542"
+    },
+    "AC cleaning (تنظيف المكيفات) — no 562331023 and no new numbers",
+    "Pool cleaning (المسابح) — no 562331023 and no new numbers"
+  ],
+  "live_check": {
+    "https://www.rukn-eltatawer.com/cleaning-company-in-dubai/": {
+      "title": "شركة تنظيف منازل في دبي 🧹 0552258890 🧽 خصم 30% لنهاية الشهر",
+      "call": "tel:+971552258890",
+      "whatsapp": "https://wa.me/971552258890"
+    },
+    "https://www.rukn-eltatawer.com/insect-control-in-dubai/": {
+      "title": "شركة مكافحة حشرات في دبي 🪲 0509551737 🪳 اعتماد بلديه ومواد أمنه",
+      "call": "tel:+971509551737",
+      "whatsapp": "https://wa.me/971509551737"
+    },
+    "https://www.rukn-eltatawer.com/sterilization-in-dubai/": {
+      "title": "شركة تعقيم في دبي 🧹 0509551737 🧽 خصم 30% لنهاية الشهر",
+      "call": "tel:+971509551737",
+      "whatsapp": "https://wa.me/971509551737"
+    },
+    "https://www.rukn-eltatawer.com/abu-dhabi-pigeons-repellent-installation-company/": {
+      "title": "شركة تركيب طارد حمام في أبوظبي 🪲 0509551737 🪳 اعتماد بلديه ومواد أمنه",
+      "call": "tel:+971509551737",
+      "whatsapp": "https://wa.me/971509551737"
+    },
+    "https://www.rukn-eltatawer.com/hourly-cleaning-maids-dubai/": {
+      "title": "عاملات تنظيف بالساعة في دبي 🧹 0544438542 🧴 خدامات و شغالات",
+      "call": "tel:+971544438542",
+      "whatsapp": "https://wa.me/971544438542"
+    },
+    "https://www.rukn-eltatawer.com/mobile-car-wash-in-abu-dhabi/": {
+      "old_number": false,
+      "new_cleaning_or_pest": false
+    }
+  },
+  "db_after": {
+    "562331023_postmeta": 0,
+    "562331023_posts": 0,
+    "562331023_options": 0,
+    "cleaning_posts_with_0552258890": 194,
+    "pest_posts_with_0509551737": 188
+  },
+  "posts": {
+    "clean": [
+      {
+        "id": 344,
+        "slug": "cleaning-company-in-dubai",
+        "title": "شركة تنظيف منازل في دبي"
+      },
+      {
+        "id": 416,
+        "slug": "ras-al-khaimah-cleaning",
+        "title": "شركة تنظيف منازل في رأس الخيمة"
+      },
+      {
+        "id": 471,
+        "slug": "cleaning-company-in-abu-dhabi",
+        "title": "شركة تنظيف منازل في أبوظبي"
+      },
+      {
+        "id": 479,
+        "slug": "house-cleaning-company-in-fujairah",
+        "title": "شركة تنظيف منازل في الفجيرة"
+      },
+      {
+        "id": 483,
+        "slug": "house-cleaning-company-in-ajman",
+        "title": "شركة تنظيف منازل في عجمان"
+      },
+      {
+        "id": 763,
+        "slug": "abu-dhabi-glass-facade-cleaning-company",
+        "title": "شركة تنظيف واجهات زجاج أبوظبي"
+      },
+      {
+        "id": 765,
+        "slug": "dubai-glass-facade-cleaning-company",
+        "title": "شركة تنظيف واجهات زجاج دبي"
+      },
+      {
+        "id": 767,
+        "slug": "sharjah-glass-facade-cleaning-company",
+        "title": "شركة تنظيف واجهات زجاج الشارقة"
+      },
+      {
+        "id": 775,
+        "slug": "ras-al-khaimah-carpet-cleaning-company",
+        "title": "شركة تنظيف سجاد رأس الخيمة"
+      },
+      {
+        "id": 789,
+        "slug": "hourly-cleaning-maids-abu-dhabi",
+        "title": "عاملات تنظيف بالساعه في أبوظبي"
+      },
+      {
+        "id": 797,
+        "slug": "ajman-majlis-cleaning-company",
+        "title": "شركة تنظيف مجالس عجمان"
+      },
+      {
+        "id": 799,
+        "slug": "dubai-carpet-cleaning-company",
+        "title": "شركة تنظيف سجاد دبي"
+      },
+      {
+        "id": 801,
+        "slug": "al-ain-boards-cleaning-company",
+        "title": "شركة تنظيف مجالس العين"
+      },
+      {
+        "id": 803,
+        "slug": "umm-al-quwain-apartment-cleaning-company",
+        "title": "شركة تنظيف شقق أم القيوين"
+      },
+      {
+        "id": 805,
+        "slug": "fujairah-apartment-cleaning-company",
+        "title": "شركة تنظيف شقق الفجيرة"
+      },
+      {
+        "id": 807,
+        "slug": "abu-dhabi-sofa-cleaning-company",
+        "title": "شركة تنظيف كنب أبوظبي"
+      },
+      {
+        "id": 955,
+        "slug": "sharjah-kitchen-cleaning-company",
+        "title": "شركة تنظيف مطابخ الشارقة"
+      },
+      {
+        "id": 957,
+        "slug": "dubai-tank-cleaning-company",
+        "title": "شركة تنظيف خزانات دبي"
+      },
+      {
+        "id": 959,
+        "slug": "sharjah-tank-cleaning-company",
+        "title": "شركة تنظيف خزانات الشارقة"
+      },
+      {
+        "id": 962,
+        "slug": "al-ain-villas-cleaning-company",
+        "title": "شركة تنظيف فلل العين"
+      },
+      {
+        "id": 964,
+        "slug": "abu-dhabi-villas-cleaning-company",
+        "title": "شركة تنظيف فلل في أبوظبي"
+      },
+      {
+        "id": 966,
+        "slug": "dubai-apartments-cleaning-company",
+        "title": "شركة تنظيف شقق دبي"
+      },
+      {
+        "id": 968,
+        "slug": "al-ain-apartment-cleaning-company",
+        "title": "شركة تنظيف شقق في العين"
+      },
+      {
+        "id": 970,
+        "slug": "abu-dhabi-apartments-cleaning-company",
+        "title": "شركة تنظيف شقق أبوظبي"
+      },
+      {
+        "id": 972,
+        "slug": "ras-al-khaimah-villas-cleaning-company",
+        "title": "شركة تنظيف فلل رأس الخيمة"
+      },
+      {
+        "id": 974,
+        "slug": "fujairah-villas-cleaning-company",
+        "title": "شركة تنظيف فلل الفجيرة"
+      },
+      {
+        "id": 976,
+        "slug": "umm-al-quwain-villas-cleaning-company",
+        "title": "شركة تنظيف فلل أم القيوين"
+      },
+      {
+        "id": 978,
+        "slug": "ajman-villas-cleaning-company",
+        "title": "شركة تنظيف فلل عجمان"
+      },
+      {
+        "id": 980,
+        "slug": "sharjah-villas-cleaning-company",
+        "title": "شركة تنظيف فلل الشارقة"
+      },
+      {
+        "id": 982,
+        "slug": "dubai-villas-cleaning-company",
+        "title": "شركة تنظيف فلل دبي"
+      },
+      {
+        "id": 984,
+        "slug": "dubai-sofa-cleaning-company",
+        "title": "شركة تنظيف كنب دبي"
+      },
+      {
+        "id": 986,
+        "slug": "al-ain-sofa-cleaning-company",
+        "title": "شركة تنظيف كنب العين"
+      },
+      {
+        "id": 988,
+        "slug": "ras-al-khaimah-apartment-cleaning-company",
+        "title": "شركة تنظيف شقق رأس الخيمة"
+      },
+      {
+        "id": 990,
+        "slug": "ajman-apartments-cleaning-company",
+        "title": "شركة تنظيف شقق عجمان"
+      },
+      {
+        "id": 992,
+        "slug": "sharjah-apartments-cleaning-company",
+        "title": "شركة تنظيف شقق الشارقة"
+      },
+      {
+        "id": 994,
+        "slug": "board-cleaning-company-sharjah",
+        "title": "شركة تنظيف مجالس الشارقة"
+      },
+      {
+        "id": 997,
+        "slug": "dubai-majlis-cleaning-company",
+        "title": "شركة تنظيف مجالس دبي"
+      },
+      {
+        "id": 999,
+        "slug": "abu-dhabi-majlis-cleaning-company",
+        "title": "شركة تنظيف مجالس أبوظبي"
+      },
+      {
+        "id": 1001,
+        "slug": "ras-al-khaimah-sofa-cleaning-company",
+        "title": "شركة تنظيف كنب رأس الخيمة"
+      },
+      {
+        "id": 1003,
+        "slug": "fujairah-sofa-cleaning-company",
+        "title": "شركة تنظيف كنب الفجيرة"
+      },
+      {
+        "id": 1005,
+        "slug": "umm-al-quwain-sofa-cleaning-company",
+        "title": "شركة تنظيف كنب أم القيوين"
+      },
+      {
+        "id": 1007,
+        "slug": "ajman-sofa-cleaning-company",
+        "title": "شركة تنظيف كنب عجمان"
+      },
+      {
+        "id": 1009,
+        "slug": "sharjah-sofa-cleaning-company",
+        "title": "شركة تنظيف كنب الشارقة"
+      },
+      {
+        "id": 1011,
+        "slug": "umm-al-quwain-carpet-cleaning-company",
+        "title": "شركة تنظيف سجاد أم القيوين"
+      },
+      {
+        "id": 1013,
+        "slug": "ajman-carpet-cleaning-company",
+        "title": "شركة تنظيف سجاد عجمان"
+      },
+      {
+        "id": 1015,
+        "slug": "sharjah-carpet-cleaning-company",
+        "title": "شركة تنظيف سجاد الشارقة"
+      },
+      {
+        "id": 1017,
+        "slug": "al-ain-carpet-cleaning-company",
+        "title": "شركة تنظيف سجاد العين"
+      },
+      {
+        "id": 1019,
+        "slug": "abu-dhabi-carpet-cleaning-company",
+        "title": "شركة تنظيف سجاد أبوظبي"
+      },
+      {
+        "id": 1021,
+        "slug": "ras-al-khaimah-boards-cleaning-company",
+        "title": "شركة تنظيف مجالس رأس الخيمة"
+      },
+      {
+        "id": 1044,
+        "slug": "fujairah-carpet-cleaning-company",
+        "title": "شركة تنظيف سجاد الفجيرة"
+      },
+      {
+        "id": 1048,
+        "slug": "abu-dhabi-kitchen-cleaning-company",
+        "title": "شركة تنظيف مطابخ أبوظبي"
+      },
+      {
+        "id": 1050,
+        "slug": "dubai-kitchen-cleaning-company",
+        "title": "شركة تنظيف مطابخ دبي"
+      },
+      {
+        "id": 1052,
+        "slug": "umm-al-quwain-council-cleaning-company",
+        "title": "شركة تنظيف مجالس أم القيوين"
+      },
+      {
+        "id": 1220,
+        "slug": "abu-dhabi-tank-cleaning-company",
+        "title": "شركة تنظيف خزانات أبوظبي"
+      },
+      {
+        "id": 1222,
+        "slug": "fujairah-council-cleaning-company",
+        "title": "شركة تنظيف مجالس الفجيرة"
+      },
+      {
+        "id": 2999,
+        "slug": "cleaning-company-in-sharjah",
+        "title": "شركة تنظيف منازل في الشارقة"
+      },
+      {
+        "id": 5900,
+        "slug": "palace-cleaning-abu-dhabi",
+        "title": "شركة تنظيف قصور في أبوظبي"
+      },
+      {
+        "id": 5901,
+        "slug": "office-cleaning-abu-dhabi",
+        "title": "شركة تنظيف مكاتب في أبوظبي"
+      },
+      {
+        "id": 5902,
+        "slug": "school-nursery-cleaning-abu-dhabi",
+        "title": "شركة تنظيف مدارس وحضانات في أبوظبي"
+      },
+      {
+        "id": 5903,
+        "slug": "hospital-clinic-cleaning-abu-dhabi",
+        "title": "شركة تنظيف مستشفيات وعيادات في أبوظبي"
+      },
+      {
+        "id": 5904,
+        "slug": "mall-cleaning-abu-dhabi",
+        "title": "شركة تنظيف محلات تجارية ومولات في أبوظبي"
+      },
+      {
+        "id": 5905,
+        "slug": "bathroom-cleaning-abu-dhabi",
+        "title": "شركة تنظيف حمامات في أبوظبي"
+      },
+      {
+        "id": 5906,
+        "slug": "water-tank-cleaning-abu-dhabi",
+        "title": "شركة تنظيف خزانات مياه في أبوظبي"
+      },
+      {
+        "id": 5907,
+        "slug": "diesel-tank-cleaning-abu-dhabi",
+        "title": "شركة تنظيف خزانات ديزل في أبوظبي"
+      },
+      {
+        "id": 5908,
+        "slug": "moquette-cleaning-abu-dhabi",
+        "title": "شركة تنظيف موكيت في أبوظبي"
+      },
+      {
+        "id": 5909,
+        "slug": "sofa-cleaning-abu-dhabi",
+        "title": "شركة تنظيف كنب في أبوظبي"
+      },
+      {
+        "id": 5910,
+        "slug": "curtain-cleaning-abu-dhabi",
+        "title": "شركة تنظيف ستائر في أبوظبي"
+      },
+      {
+        "id": 5911,
+        "slug": "mattress-cleaning-abu-dhabi",
+        "title": "شركة تنظيف مراتب في أبوظبي"
+      },
+      {
+        "id": 5912,
+        "slug": "marble-polishing-abu-dhabi",
+        "title": "شركة تنظيف أرضيات رخام وجلي رخام في أبوظبي"
+      },
+      {
+        "id": 5913,
+        "slug": "glass-facade-cleaning-abu-dhabi",
+        "title": "شركة تنظيف واجهات زجاجية في أبوظبي"
+      },
+      {
+        "id": 5914,
+        "slug": "stone-facade-cleaning-abu-dhabi",
+        "title": "شركة تنظيف واجهات حجرية في أبوظبي"
+      },
+      {
+        "id": 5915,
+        "slug": "garage-cleaning-abu-dhabi",
+        "title": "شركة تنظيف كراجات ومواقف سيارات في أبوظبي"
+      },
+      {
+        "id": 5918,
+        "slug": "chimney-cleaning-abu-dhabi",
+        "title": "شركة تنظيف المداخن والشفاطات في أبوظبي"
+      },
+      {
+        "id": 5919,
+        "slug": "palace-cleaning-dubai",
+        "title": "شركة تنظيف قصور في دبي"
+      },
+      {
+        "id": 5920,
+        "slug": "office-cleaning-dubai",
+        "title": "شركة تنظيف مكاتب في دبي"
+      },
+      {
+        "id": 5921,
+        "slug": "school-nursery-cleaning-dubai",
+        "title": "شركة تنظيف مدارس وحضانات في دبي"
+      },
+      {
+        "id": 5922,
+        "slug": "hospital-clinic-cleaning-dubai",
+        "title": "شركة تنظيف مستشفيات وعيادات في دبي"
+      },
+      {
+        "id": 5923,
+        "slug": "mall-cleaning-dubai",
+        "title": "شركة تنظيف محلات تجارية ومولات في دبي"
+      },
+      {
+        "id": 5924,
+        "slug": "bathroom-cleaning-dubai",
+        "title": "شركة تنظيف حمامات في دبي"
+      },
+      {
+        "id": 5925,
+        "slug": "water-tank-cleaning-dubai",
+        "title": "شركة تنظيف خزانات مياه في دبي"
+      },
+      {
+        "id": 5926,
+        "slug": "diesel-tank-cleaning-dubai",
+        "title": "شركة تنظيف خزانات ديزل في دبي"
+      },
+      {
+        "id": 5927,
+        "slug": "moquette-cleaning-dubai",
+        "title": "شركة تنظيف موكيت في دبي"
+      },
+      {
+        "id": 5928,
+        "slug": "curtain-cleaning-dubai",
+        "title": "شركة تنظيف ستائر في دبي"
+      },
+      {
+        "id": 5929,
+        "slug": "mattress-cleaning-dubai",
+        "title": "شركة تنظيف مراتب في دبي"
+      },
+      {
+        "id": 5930,
+        "slug": "marble-polishing-dubai",
+        "title": "شركة تنظيف أرضيات رخام وجلي رخام في دبي"
+      },
+      {
+        "id": 5931,
+        "slug": "glass-facade-cleaning-dubai",
+        "title": "شركة تنظيف واجهات زجاجية في دبي"
+      },
+      {
+        "id": 5932,
+        "slug": "stone-facade-cleaning-dubai",
+        "title": "شركة تنظيف واجهات حجرية في دبي"
+      },
+      {
+        "id": 5933,
+        "slug": "garage-cleaning-dubai",
+        "title": "شركة تنظيف كراجات ومواقف سيارات في دبي"
+      },
+      {
+        "id": 5936,
+        "slug": "chimney-cleaning-dubai",
+        "title": "شركة تنظيف المداخن والشفاطات في دبي"
+      },
+      {
+        "id": 5937,
+        "slug": "palace-cleaning-sharjah",
+        "title": "شركة تنظيف قصور في الشارقة"
+      },
+      {
+        "id": 5938,
+        "slug": "office-cleaning-sharjah",
+        "title": "شركة تنظيف مكاتب في الشارقة"
+      },
+      {
+        "id": 5939,
+        "slug": "school-nursery-cleaning-sharjah",
+        "title": "شركة تنظيف مدارس وحضانات في الشارقة"
+      },
+      {
+        "id": 5940,
+        "slug": "hospital-clinic-cleaning-sharjah",
+        "title": "شركة تنظيف مستشفيات وعيادات في الشارقة"
+      },
+      {
+        "id": 5941,
+        "slug": "mall-cleaning-sharjah",
+        "title": "شركة تنظيف محلات تجارية ومولات في الشارقة"
+      },
+      {
+        "id": 5942,
+        "slug": "bathroom-cleaning-sharjah",
+        "title": "شركة تنظيف حمامات في الشارقة"
+      },
+      {
+        "id": 5943,
+        "slug": "water-tank-cleaning-sharjah",
+        "title": "شركة تنظيف خزانات مياه في الشارقة"
+      },
+      {
+        "id": 5944,
+        "slug": "diesel-tank-cleaning-sharjah",
+        "title": "شركة تنظيف خزانات ديزل في الشارقة"
+      },
+      {
+        "id": 5945,
+        "slug": "moquette-cleaning-sharjah",
+        "title": "شركة تنظيف موكيت في الشارقة"
+      },
+      {
+        "id": 5946,
+        "slug": "curtain-cleaning-sharjah",
+        "title": "شركة تنظيف ستائر في الشارقة"
+      },
+      {
+        "id": 5947,
+        "slug": "mattress-cleaning-sharjah",
+        "title": "شركة تنظيف مراتب في الشارقة"
+      },
+      {
+        "id": 5948,
+        "slug": "marble-polishing-sharjah",
+        "title": "شركة تنظيف أرضيات رخام وجلي رخام في الشارقة"
+      },
+      {
+        "id": 5949,
+        "slug": "glass-facade-cleaning-sharjah",
+        "title": "شركة تنظيف واجهات زجاجية في الشارقة"
+      },
+      {
+        "id": 5950,
+        "slug": "stone-facade-cleaning-sharjah",
+        "title": "شركة تنظيف واجهات حجرية في الشارقة"
+      },
+      {
+        "id": 5951,
+        "slug": "garage-cleaning-sharjah",
+        "title": "شركة تنظيف كراجات ومواقف سيارات في الشارقة"
+      },
+      {
+        "id": 5954,
+        "slug": "chimney-cleaning-sharjah",
+        "title": "شركة تنظيف المداخن والشفاطات في الشارقة"
+      },
+      {
+        "id": 5955,
+        "slug": "palace-cleaning-ajman",
+        "title": "شركة تنظيف قصور في عجمان"
+      },
+      {
+        "id": 5956,
+        "slug": "office-cleaning-ajman",
+        "title": "شركة تنظيف مكاتب في عجمان"
+      },
+      {
+        "id": 5957,
+        "slug": "school-nursery-cleaning-ajman",
+        "title": "شركة تنظيف مدارس وحضانات في عجمان"
+      },
+      {
+        "id": 5958,
+        "slug": "hospital-clinic-cleaning-ajman",
+        "title": "شركة تنظيف مستشفيات وعيادات في عجمان"
+      },
+      {
+        "id": 5959,
+        "slug": "mall-cleaning-ajman",
+        "title": "شركة تنظيف محلات تجارية ومولات في عجمان"
+      },
+      {
+        "id": 5961,
+        "slug": "kitchen-cleaning-ajman",
+        "title": "شركة تنظيف مطابخ في عجمان"
+      },
+      {
+        "id": 5962,
+        "slug": "bathroom-cleaning-ajman",
+        "title": "شركة تنظيف حمامات في عجمان"
+      },
+      {
+        "id": 5963,
+        "slug": "water-tank-cleaning-ajman",
+        "title": "شركة تنظيف خزانات مياه في عجمان"
+      },
+      {
+        "id": 5964,
+        "slug": "diesel-tank-cleaning-ajman",
+        "title": "شركة تنظيف خزانات ديزل في عجمان"
+      },
+      {
+        "id": 5965,
+        "slug": "moquette-cleaning-ajman",
+        "title": "شركة تنظيف موكيت في عجمان"
+      },
+      {
+        "id": 5966,
+        "slug": "curtain-cleaning-ajman",
+        "title": "شركة تنظيف ستائر في عجمان"
+      },
+      {
+        "id": 5967,
+        "slug": "mattress-cleaning-ajman",
+        "title": "شركة تنظيف مراتب في عجمان"
+      },
+      {
+        "id": 5968,
+        "slug": "marble-polishing-ajman",
+        "title": "شركة تنظيف أرضيات رخام وجلي رخام في عجمان"
+      },
+      {
+        "id": 5969,
+        "slug": "glass-facade-cleaning-ajman",
+        "title": "شركة تنظيف واجهات زجاجية في عجمان"
+      },
+      {
+        "id": 5970,
+        "slug": "stone-facade-cleaning-ajman",
+        "title": "شركة تنظيف واجهات حجرية في عجمان"
+      },
+      {
+        "id": 5971,
+        "slug": "garage-cleaning-ajman",
+        "title": "شركة تنظيف كراجات ومواقف سيارات في عجمان"
+      },
+      {
+        "id": 5974,
+        "slug": "chimney-cleaning-ajman",
+        "title": "شركة تنظيف المداخن والشفاطات في عجمان"
+      },
+      {
+        "id": 5976,
+        "slug": "palace-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف قصور في رأس الخيمة"
+      },
+      {
+        "id": 5977,
+        "slug": "office-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف مكاتب في رأس الخيمة"
+      },
+      {
+        "id": 5978,
+        "slug": "school-nursery-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف مدارس وحضانات في رأس الخيمة"
+      },
+      {
+        "id": 5979,
+        "slug": "hospital-clinic-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف مستشفيات وعيادات في رأس الخيمة"
+      },
+      {
+        "id": 5980,
+        "slug": "mall-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف محلات تجارية ومولات في رأس الخيمة"
+      },
+      {
+        "id": 5982,
+        "slug": "kitchen-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف مطابخ في رأس الخيمة"
+      },
+      {
+        "id": 5983,
+        "slug": "bathroom-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف حمامات في رأس الخيمة"
+      },
+      {
+        "id": 5984,
+        "slug": "water-tank-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف خزانات مياه في رأس الخيمة"
+      },
+      {
+        "id": 5985,
+        "slug": "diesel-tank-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف خزانات ديزل في رأس الخيمة"
+      },
+      {
+        "id": 5986,
+        "slug": "moquette-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف موكيت في رأس الخيمة"
+      },
+      {
+        "id": 5987,
+        "slug": "curtain-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف ستائر في رأس الخيمة"
+      },
+      {
+        "id": 5988,
+        "slug": "mattress-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف مراتب في رأس الخيمة"
+      },
+      {
+        "id": 5989,
+        "slug": "marble-polishing-ras-al-khaimah",
+        "title": "شركة تنظيف أرضيات رخام وجلي رخام في رأس الخيمة"
+      },
+      {
+        "id": 5990,
+        "slug": "glass-facade-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف واجهات زجاجية في رأس الخيمة"
+      },
+      {
+        "id": 5991,
+        "slug": "stone-facade-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف واجهات حجرية في رأس الخيمة"
+      },
+      {
+        "id": 5992,
+        "slug": "garage-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف كراجات ومواقف سيارات في رأس الخيمة"
+      },
+      {
+        "id": 5995,
+        "slug": "chimney-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف المداخن والشفاطات في رأس الخيمة"
+      },
+      {
+        "id": 5996,
+        "slug": "palace-cleaning-fujairah",
+        "title": "شركة تنظيف قصور في الفجيرة"
+      },
+      {
+        "id": 5997,
+        "slug": "office-cleaning-fujairah",
+        "title": "شركة تنظيف مكاتب في الفجيرة"
+      },
+      {
+        "id": 5998,
+        "slug": "school-nursery-cleaning-fujairah",
+        "title": "شركة تنظيف مدارس وحضانات في الفجيرة"
+      },
+      {
+        "id": 5999,
+        "slug": "hospital-clinic-cleaning-fujairah",
+        "title": "شركة تنظيف مستشفيات وعيادات في الفجيرة"
+      },
+      {
+        "id": 6000,
+        "slug": "mall-cleaning-fujairah",
+        "title": "شركة تنظيف محلات تجارية ومولات في الفجيرة"
+      },
+      {
+        "id": 6001,
+        "slug": "kitchen-cleaning-fujairah",
+        "title": "شركة تنظيف مطابخ في الفجيرة"
+      },
+      {
+        "id": 6002,
+        "slug": "bathroom-cleaning-fujairah",
+        "title": "شركة تنظيف حمامات في الفجيرة"
+      },
+      {
+        "id": 6003,
+        "slug": "water-tank-cleaning-fujairah",
+        "title": "شركة تنظيف خزانات مياه في الفجيرة"
+      },
+      {
+        "id": 6004,
+        "slug": "diesel-tank-cleaning-fujairah",
+        "title": "شركة تنظيف خزانات ديزل في الفجيرة"
+      },
+      {
+        "id": 6005,
+        "slug": "moquette-cleaning-fujairah",
+        "title": "شركة تنظيف موكيت في الفجيرة"
+      },
+      {
+        "id": 6006,
+        "slug": "curtain-cleaning-fujairah",
+        "title": "شركة تنظيف ستائر في الفجيرة"
+      },
+      {
+        "id": 6007,
+        "slug": "mattress-cleaning-fujairah",
+        "title": "شركة تنظيف مراتب في الفجيرة"
+      },
+      {
+        "id": 6008,
+        "slug": "marble-polishing-fujairah",
+        "title": "شركة تنظيف أرضيات رخام وجلي رخام في الفجيرة"
+      },
+      {
+        "id": 6009,
+        "slug": "glass-facade-cleaning-fujairah",
+        "title": "شركة تنظيف واجهات زجاجية في الفجيرة"
+      },
+      {
+        "id": 6010,
+        "slug": "stone-facade-cleaning-fujairah",
+        "title": "شركة تنظيف واجهات حجرية في الفجيرة"
+      },
+      {
+        "id": 6011,
+        "slug": "garage-cleaning-fujairah",
+        "title": "شركة تنظيف كراجات ومواقف سيارات في الفجيرة"
+      },
+      {
+        "id": 6014,
+        "slug": "chimney-cleaning-fujairah",
+        "title": "شركة تنظيف المداخن والشفاطات في الفجيرة"
+      },
+      {
+        "id": 6015,
+        "slug": "home-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف منازل في أم القيوين"
+      },
+      {
+        "id": 6016,
+        "slug": "palace-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف قصور في أم القيوين"
+      },
+      {
+        "id": 6017,
+        "slug": "office-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف مكاتب في أم القيوين"
+      },
+      {
+        "id": 6018,
+        "slug": "school-nursery-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف مدارس وحضانات في أم القيوين"
+      },
+      {
+        "id": 6019,
+        "slug": "hospital-clinic-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف مستشفيات وعيادات في أم القيوين"
+      },
+      {
+        "id": 6020,
+        "slug": "mall-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف محلات تجارية ومولات في أم القيوين"
+      },
+      {
+        "id": 6022,
+        "slug": "kitchen-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف مطابخ في أم القيوين"
+      },
+      {
+        "id": 6023,
+        "slug": "bathroom-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف حمامات في أم القيوين"
+      },
+      {
+        "id": 6024,
+        "slug": "water-tank-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف خزانات مياه في أم القيوين"
+      },
+      {
+        "id": 6025,
+        "slug": "diesel-tank-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف خزانات ديزل في أم القيوين"
+      },
+      {
+        "id": 6026,
+        "slug": "moquette-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف موكيت في أم القيوين"
+      },
+      {
+        "id": 6027,
+        "slug": "curtain-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف ستائر في أم القيوين"
+      },
+      {
+        "id": 6028,
+        "slug": "mattress-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف مراتب في أم القيوين"
+      },
+      {
+        "id": 6029,
+        "slug": "marble-polishing-umm-al-quwain",
+        "title": "شركة تنظيف أرضيات رخام وجلي رخام في أم القيوين"
+      },
+      {
+        "id": 6030,
+        "slug": "glass-facade-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف واجهات زجاجية في أم القيوين"
+      },
+      {
+        "id": 6031,
+        "slug": "stone-facade-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف واجهات حجرية في أم القيوين"
+      },
+      {
+        "id": 6032,
+        "slug": "garage-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف كراجات ومواقف سيارات في أم القيوين"
+      },
+      {
+        "id": 6035,
+        "slug": "chimney-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف المداخن والشفاطات في أم القيوين"
+      },
+      {
+        "id": 6036,
+        "slug": "home-cleaning-al-ain",
+        "title": "شركة تنظيف منازل في العين"
+      },
+      {
+        "id": 6037,
+        "slug": "palace-cleaning-al-ain",
+        "title": "شركة تنظيف قصور في العين"
+      },
+      {
+        "id": 6038,
+        "slug": "office-cleaning-al-ain",
+        "title": "شركة تنظيف مكاتب في العين"
+      },
+      {
+        "id": 6039,
+        "slug": "school-nursery-cleaning-al-ain",
+        "title": "شركة تنظيف مدارس وحضانات في العين"
+      },
+      {
+        "id": 6040,
+        "slug": "hospital-clinic-cleaning-al-ain",
+        "title": "شركة تنظيف مستشفيات وعيادات في العين"
+      },
+      {
+        "id": 6041,
+        "slug": "mall-cleaning-al-ain",
+        "title": "شركة تنظيف محلات تجارية ومولات في العين"
+      },
+      {
+        "id": 6042,
+        "slug": "kitchen-cleaning-al-ain",
+        "title": "شركة تنظيف مطابخ في العين"
+      },
+      {
+        "id": 6043,
+        "slug": "bathroom-cleaning-al-ain",
+        "title": "شركة تنظيف حمامات في العين"
+      },
+      {
+        "id": 6044,
+        "slug": "water-tank-cleaning-al-ain",
+        "title": "شركة تنظيف خزانات مياه في العين"
+      },
+      {
+        "id": 6045,
+        "slug": "diesel-tank-cleaning-al-ain",
+        "title": "شركة تنظيف خزانات ديزل في العين"
+      },
+      {
+        "id": 6046,
+        "slug": "moquette-cleaning-al-ain",
+        "title": "شركة تنظيف موكيت في العين"
+      },
+      {
+        "id": 6047,
+        "slug": "curtain-cleaning-al-ain",
+        "title": "شركة تنظيف ستائر في العين"
+      },
+      {
+        "id": 6048,
+        "slug": "mattress-cleaning-al-ain",
+        "title": "شركة تنظيف مراتب في العين"
+      },
+      {
+        "id": 6049,
+        "slug": "marble-polishing-al-ain",
+        "title": "شركة تنظيف أرضيات رخام وجلي رخام في العين"
+      },
+      {
+        "id": 6050,
+        "slug": "glass-facade-cleaning-al-ain",
+        "title": "شركة تنظيف واجهات زجاجية في العين"
+      },
+      {
+        "id": 6051,
+        "slug": "stone-facade-cleaning-al-ain",
+        "title": "شركة تنظيف واجهات حجرية في العين"
+      },
+      {
+        "id": 6052,
+        "slug": "garage-cleaning-al-ain",
+        "title": "شركة تنظيف كراجات ومواقف سيارات في العين"
+      },
+      {
+        "id": 6055,
+        "slug": "chimney-cleaning-al-ain",
+        "title": "شركة تنظيف المداخن والشفاطات في العين"
+      },
+      {
+        "id": 12209,
+        "slug": "home-cleaning-services-sharjah",
+        "title": "Home Cleaning Services in Sharjah"
+      },
+      {
+        "id": 12210,
+        "slug": "cleaning-company-dubai-en",
+        "title": "Cleaning Company in Dubai"
+      }
+    ],
+    "pest": [
+      {
+        "id": 170,
+        "slug": "insect-control-in-dubai",
+        "title": "شركة مكافحة حشرات في دبي"
+      },
+      {
+        "id": 251,
+        "slug": "insect-control-in-abu-dhabi",
+        "title": "شركة مكافحة حشرات في أبوظبي"
+      },
+      {
+        "id": 263,
+        "slug": "insect-control-in-sharjah",
+        "title": "شركة مكافحة حشرات في الشارقة"
+      },
+      {
+        "id": 265,
+        "slug": "pest-control-company-in-al-ain",
+        "title": "شركة مكافحة حشرات في العين"
+      },
+      {
+        "id": 267,
+        "slug": "pest-control-company-in-ajman",
+        "title": "شركة مكافحة حشرات في عجمان"
+      },
+      {
+        "id": 269,
+        "slug": "pest-control-company-in-fujairah",
+        "title": "شركة مكافحة حشرات في الفجيرة"
+      },
+      {
+        "id": 278,
+        "slug": "insect-control-in-umm-al-quwain",
+        "title": "شركة مكافحة حشرات في أم القيوين"
+      },
+      {
+        "id": 281,
+        "slug": "insect-control-in-ras-al-khaimah",
+        "title": "شركة مكافحة حشرات في رأس الخيمة"
+      },
+      {
+        "id": 299,
+        "slug": "sterilization-in-dubai",
+        "title": "شركة تعقيم في دبي"
+      },
+      {
+        "id": 335,
+        "slug": "sterilization-in-sharjah",
+        "title": "شركة تعقيم في الشارقة"
+      },
+      {
+        "id": 339,
+        "slug": "sterilization-company-in-ajman",
+        "title": "شركة تعقيم في عجمان"
+      },
+      {
+        "id": 378,
+        "slug": "home-sterilization-company-in-ras-al-khaimah",
+        "title": "شركة تعقيم فى رأس الخيمة"
+      },
+      {
+        "id": 393,
+        "slug": "a-sterilization-company-in-abu-dhabi",
+        "title": "شركة تعقيم منازل في أبوظبي"
+      },
+      {
+        "id": 408,
+        "slug": "home-sterilization-company-in-umm-al-quwain",
+        "title": "شركة تعقيم في أم القيوين"
+      },
+      {
+        "id": 467,
+        "slug": "sterilization-company-in-fujairah",
+        "title": "شركة تعقيم في الفجيرة"
+      },
+      {
+        "id": 743,
+        "slug": "abu-dhabi-pigeons-repellent-installation-company",
+        "title": "شركة تركيب طارد حمام في أبوظبي"
+      },
+      {
+        "id": 745,
+        "slug": "pigeons-repellent-installation-company-in-al-ain",
+        "title": "شركة تركيب طارد حمام في العين"
+      },
+      {
+        "id": 747,
+        "slug": "dubai-pigeons-repellent-installation",
+        "title": "شركة تركيب طارد حمام في دبي"
+      },
+      {
+        "id": 749,
+        "slug": "sharjah-pigeons-repellent-installation-company",
+        "title": "شركة تركيب طارد حمام في الشارقة"
+      },
+      {
+        "id": 3274,
+        "slug": "termite-control-dubai",
+        "title": "شركة مكافحة الرمة في دبي"
+      },
+      {
+        "id": 3276,
+        "slug": "termite-control-sharjah",
+        "title": "شركة مكافحة الرمة في الشارقة"
+      },
+      {
+        "id": 5916,
+        "slug": "deep-cleaning-abu-dhabi",
+        "title": "شركة تنظيف وتعقيم شامل في أبوظبي"
+      },
+      {
+        "id": 5934,
+        "slug": "deep-cleaning-dubai",
+        "title": "شركة تنظيف وتعقيم شامل في دبي"
+      },
+      {
+        "id": 5952,
+        "slug": "deep-cleaning-sharjah",
+        "title": "شركة تنظيف وتعقيم شامل في الشارقة"
+      },
+      {
+        "id": 5972,
+        "slug": "deep-cleaning-ajman",
+        "title": "شركة تنظيف وتعقيم شامل في عجمان"
+      },
+      {
+        "id": 5993,
+        "slug": "deep-cleaning-ras-al-khaimah",
+        "title": "شركة تنظيف وتعقيم شامل في رأس الخيمة"
+      },
+      {
+        "id": 6012,
+        "slug": "deep-cleaning-fujairah",
+        "title": "شركة تنظيف وتعقيم شامل في الفجيرة"
+      },
+      {
+        "id": 6033,
+        "slug": "deep-cleaning-umm-al-quwain",
+        "title": "شركة تنظيف وتعقيم شامل في أم القيوين"
+      },
+      {
+        "id": 6053,
+        "slug": "deep-cleaning-al-ain",
+        "title": "شركة تنظيف وتعقيم شامل في العين"
+      },
+      {
+        "id": 6463,
+        "slug": "crawling-pest-control-abu-dhabi",
+        "title": "شركة مكافحة الحشرات الزاحفة في أبوظبي"
+      },
+      {
+        "id": 6467,
+        "slug": "flying-pest-control-abu-dhabi",
+        "title": "شركة مكافحة الحشرات الطائرة في أبوظبي"
+      },
+      {
+        "id": 6470,
+        "slug": "termite-control-abu-dhabi",
+        "title": "شركة مكافحة النمل الأبيض (الرمة) في أبوظبي"
+      },
+      {
+        "id": 6473,
+        "slug": "ant-control-abu-dhabi",
+        "title": "شركة مكافحة النمل الأسود والأحمر في أبوظبي"
+      },
+      {
+        "id": 6475,
+        "slug": "cockroach-control-abu-dhabi",
+        "title": "شركة مكافحة الصراصير في أبوظبي"
+      },
+      {
+        "id": 6485,
+        "slug": "bed-bug-control-abu-dhabi",
+        "title": "شركة مكافحة بق الفراش في أبوظبي"
+      },
+      {
+        "id": 6489,
+        "slug": "rodent-control-abu-dhabi",
+        "title": "شركة مكافحة الفئران والقوارض في أبوظبي"
+      },
+      {
+        "id": 6492,
+        "slug": "snake-control-abu-dhabi",
+        "title": "شركة مكافحة الأفاعي في أبوظبي"
+      },
+      {
+        "id": 6495,
+        "slug": "scorpion-control-abu-dhabi",
+        "title": "شركة مكافحة العقارب في أبوظبي"
+      },
+      {
+        "id": 6499,
+        "slug": "flea-control-abu-dhabi",
+        "title": "شركة مكافحة البراغيث في أبوظبي"
+      },
+      {
+        "id": 6504,
+        "slug": "lizard-control-abu-dhabi",
+        "title": "شركة مكافحة الوزغ (البرص) في أبوظبي"
+      },
+      {
+        "id": 6508,
+        "slug": "bird-control-abu-dhabi",
+        "title": "شركة مكافحة الطيور في أبوظبي"
+      },
+      {
+        "id": 6512,
+        "slug": "mosquito-fly-control-abu-dhabi",
+        "title": "شركة مكافحة البعوض والذباب في أبوظبي"
+      },
+      {
+        "id": 6516,
+        "slug": "pigeon-net-installation-abu-dhabi",
+        "title": "شركة تركيب شبك طارد للحمام في أبوظبي"
+      },
+      {
+        "id": 6520,
+        "slug": "pigeon-spikes-installation-abu-dhabi",
+        "title": "شركة تركيب مسامير طاردة للحمام في أبوظبي"
+      },
+      {
+        "id": 6527,
+        "slug": "bird-sound-device-abu-dhabi",
+        "title": "شركة تركيب أجهزة صوتية لطرد الطيور في أبوظبي"
+      },
+      {
+        "id": 6531,
+        "slug": "steam-disinfection-abu-dhabi",
+        "title": "شركة التعقيم بالبخار في أبوظبي"
+      },
+      {
+        "id": 6534,
+        "slug": "chlorine-disinfection-abu-dhabi",
+        "title": "شركة التعقيم بالكلور في أبوظبي"
+      },
+      {
+        "id": 6537,
+        "slug": "ozone-disinfection-abu-dhabi",
+        "title": "شركة التعقيم بالأوزون في أبوظبي"
+      },
+      {
+        "id": 6540,
+        "slug": "crawling-pest-control-dubai",
+        "title": "شركة مكافحة الحشرات الزاحفة في دبي"
+      },
+      {
+        "id": 6547,
+        "slug": "flying-pest-control-dubai",
+        "title": "شركة مكافحة الحشرات الطائرة في دبي"
+      },
+      {
+        "id": 6552,
+        "slug": "ant-control-dubai",
+        "title": "شركة مكافحة النمل الأسود والأحمر في دبي"
+      },
+      {
+        "id": 6555,
+        "slug": "cockroach-control-dubai",
+        "title": "شركة مكافحة الصراصير في دبي"
+      },
+      {
+        "id": 6558,
+        "slug": "bed-bug-control-dubai",
+        "title": "شركة مكافحة بق الفراش في دبي"
+      },
+      {
+        "id": 6567,
+        "slug": "rodent-control-dubai",
+        "title": "شركة مكافحة الفئران والقوارض في دبي"
+      },
+      {
+        "id": 6571,
+        "slug": "snake-control-dubai",
+        "title": "شركة مكافحة الأفاعي في دبي"
+      },
+      {
+        "id": 6574,
+        "slug": "scorpion-control-dubai",
+        "title": "شركة مكافحة العقارب في دبي"
+      },
+      {
+        "id": 6577,
+        "slug": "flea-control-dubai",
+        "title": "شركة مكافحة البراغيث في دبي"
+      },
+      {
+        "id": 6581,
+        "slug": "lizard-control-dubai",
+        "title": "شركة مكافحة الوزغ (البرص) في دبي"
+      },
+      {
+        "id": 6588,
+        "slug": "bird-control-dubai",
+        "title": "شركة مكافحة الطيور في دبي"
+      },
+      {
+        "id": 6590,
+        "slug": "mosquito-fly-control-dubai",
+        "title": "شركة مكافحة البعوض والذباب في دبي"
+      },
+      {
+        "id": 6593,
+        "slug": "pigeon-net-installation-dubai",
+        "title": "شركة تركيب شبك طارد للحمام في دبي"
+      },
+      {
+        "id": 6595,
+        "slug": "pigeon-spikes-installation-dubai",
+        "title": "شركة تركيب مسامير طاردة للحمام في دبي"
+      },
+      {
+        "id": 6599,
+        "slug": "bird-sound-device-dubai",
+        "title": "شركة تركيب أجهزة صوتية لطرد الطيور في دبي"
+      },
+      {
+        "id": 6608,
+        "slug": "steam-disinfection-dubai",
+        "title": "شركة التعقيم بالبخار في دبي"
+      },
+      {
+        "id": 6610,
+        "slug": "chlorine-disinfection-dubai",
+        "title": "شركة التعقيم بالكلور في دبي"
+      },
+      {
+        "id": 6612,
+        "slug": "ozone-disinfection-dubai",
+        "title": "شركة التعقيم بالأوزون في دبي"
+      },
+      {
+        "id": 6615,
+        "slug": "crawling-pest-control-sharjah",
+        "title": "شركة مكافحة الحشرات الزاحفة في الشارقة"
+      },
+      {
+        "id": 6618,
+        "slug": "flying-pest-control-sharjah",
+        "title": "شركة مكافحة الحشرات الطائرة في الشارقة"
+      },
+      {
+        "id": 6626,
+        "slug": "ant-control-sharjah",
+        "title": "شركة مكافحة النمل الأسود والأحمر في الشارقة"
+      },
+      {
+        "id": 6628,
+        "slug": "cockroach-control-sharjah",
+        "title": "شركة مكافحة الصراصير في الشارقة"
+      },
+      {
+        "id": 6630,
+        "slug": "bed-bug-control-sharjah",
+        "title": "شركة مكافحة بق الفراش في الشارقة"
+      },
+      {
+        "id": 6632,
+        "slug": "rodent-control-sharjah",
+        "title": "شركة مكافحة الفئران والقوارض في الشارقة"
+      },
+      {
+        "id": 6635,
+        "slug": "snake-control-sharjah",
+        "title": "شركة مكافحة الأفاعي في الشارقة"
+      },
+      {
+        "id": 6638,
+        "slug": "scorpion-control-sharjah",
+        "title": "شركة مكافحة العقارب في الشارقة"
+      },
+      {
+        "id": 6641,
+        "slug": "flea-control-sharjah",
+        "title": "شركة مكافحة البراغيث في الشارقة"
+      },
+      {
+        "id": 6644,
+        "slug": "lizard-control-sharjah",
+        "title": "شركة مكافحة الوزغ (البرص) في الشارقة"
+      },
+      {
+        "id": 6647,
+        "slug": "bird-control-sharjah",
+        "title": "شركة مكافحة الطيور في الشارقة"
+      },
+      {
+        "id": 6652,
+        "slug": "mosquito-fly-control-sharjah",
+        "title": "شركة مكافحة البعوض والذباب في الشارقة"
+      },
+      {
+        "id": 6655,
+        "slug": "pigeon-net-installation-sharjah",
+        "title": "شركة تركيب شبك طارد للحمام في الشارقة"
+      },
+      {
+        "id": 6658,
+        "slug": "pigeon-spikes-installation-sharjah",
+        "title": "شركة تركيب مسامير طاردة للحمام في الشارقة"
+      },
+      {
+        "id": 6660,
+        "slug": "bird-sound-device-sharjah",
+        "title": "شركة تركيب أجهزة صوتية لطرد الطيور في الشارقة"
+      },
+      {
+        "id": 6662,
+        "slug": "steam-disinfection-sharjah",
+        "title": "شركة التعقيم بالبخار في الشارقة"
+      },
+      {
+        "id": 6668,
+        "slug": "chlorine-disinfection-sharjah",
+        "title": "شركة التعقيم بالكلور في الشارقة"
+      },
+      {
+        "id": 6671,
+        "slug": "ozone-disinfection-sharjah",
+        "title": "شركة التعقيم بالأوزون في الشارقة"
+      },
+      {
+        "id": 6673,
+        "slug": "crawling-pest-control-ajman",
+        "title": "شركة مكافحة الحشرات الزاحفة في عجمان"
+      },
+      {
+        "id": 6675,
+        "slug": "flying-pest-control-ajman",
+        "title": "شركة مكافحة الحشرات الطائرة في عجمان"
+      },
+      {
+        "id": 6677,
+        "slug": "termite-control-ajman",
+        "title": "شركة مكافحة النمل الأبيض (الرمة) في عجمان"
+      },
+      {
+        "id": 6684,
+        "slug": "ant-control-ajman",
+        "title": "شركة مكافحة النمل الأسود والأحمر في عجمان"
+      },
+      {
+        "id": 6686,
+        "slug": "cockroach-control-ajman",
+        "title": "شركة مكافحة الصراصير في عجمان"
+      },
+      {
+        "id": 6688,
+        "slug": "bed-bug-control-ajman",
+        "title": "شركة مكافحة بق الفراش في عجمان"
+      },
+      {
+        "id": 6690,
+        "slug": "rodent-control-ajman",
+        "title": "شركة مكافحة الفئران والقوارض في عجمان"
+      },
+      {
+        "id": 6693,
+        "slug": "snake-control-ajman",
+        "title": "شركة مكافحة الأفاعي في عجمان"
+      },
+      {
+        "id": 6699,
+        "slug": "scorpion-control-ajman",
+        "title": "شركة مكافحة العقارب في عجمان"
+      },
+      {
+        "id": 6701,
+        "slug": "flea-control-ajman",
+        "title": "شركة مكافحة البراغيث في عجمان"
+      },
+      {
+        "id": 6703,
+        "slug": "lizard-control-ajman",
+        "title": "شركة مكافحة الوزغ (البرص) في عجمان"
+      },
+      {
+        "id": 6706,
+        "slug": "bird-control-ajman",
+        "title": "شركة مكافحة الطيور في عجمان"
+      },
+      {
+        "id": 6709,
+        "slug": "mosquito-fly-control-ajman",
+        "title": "شركة مكافحة البعوض والذباب في عجمان"
+      },
+      {
+        "id": 6714,
+        "slug": "pigeon-net-installation-ajman",
+        "title": "شركة تركيب شبك طارد للحمام في عجمان"
+      },
+      {
+        "id": 6715,
+        "slug": "pigeon-spikes-installation-ajman",
+        "title": "شركة تركيب مسامير طاردة للحمام في عجمان"
+      },
+      {
+        "id": 6718,
+        "slug": "bird-sound-device-ajman",
+        "title": "شركة تركيب أجهزة صوتية لطرد الطيور في عجمان"
+      },
+      {
+        "id": 6720,
+        "slug": "steam-disinfection-ajman",
+        "title": "شركة التعقيم بالبخار في عجمان"
+      },
+      {
+        "id": 6723,
+        "slug": "chlorine-disinfection-ajman",
+        "title": "شركة التعقيم بالكلور في عجمان"
+      },
+      {
+        "id": 6729,
+        "slug": "ozone-disinfection-ajman",
+        "title": "شركة التعقيم بالأوزون في عجمان"
+      },
+      {
+        "id": 6731,
+        "slug": "crawling-pest-control-ras-al-khaimah",
+        "title": "شركة مكافحة الحشرات الزاحفة في رأس الخيمة"
+      },
+      {
+        "id": 6733,
+        "slug": "flying-pest-control-ras-al-khaimah",
+        "title": "شركة مكافحة الحشرات الطائرة في رأس الخيمة"
+      },
+      {
+        "id": 6735,
+        "slug": "termite-control-ras-al-khaimah",
+        "title": "شركة مكافحة النمل الأبيض (الرمة) في رأس الخيمة"
+      },
+      {
+        "id": 6737,
+        "slug": "ant-control-ras-al-khaimah",
+        "title": "شركة مكافحة النمل الأسود والأحمر في رأس الخيمة"
+      },
+      {
+        "id": 6743,
+        "slug": "cockroach-control-ras-al-khaimah",
+        "title": "شركة مكافحة الصراصير في رأس الخيمة"
+      },
+      {
+        "id": 6745,
+        "slug": "bed-bug-control-ras-al-khaimah",
+        "title": "شركة مكافحة بق الفراش في رأس الخيمة"
+      },
+      {
+        "id": 6747,
+        "slug": "rodent-control-ras-al-khaimah",
+        "title": "شركة مكافحة الفئران والقوارض في رأس الخيمة"
+      },
+      {
+        "id": 6749,
+        "slug": "snake-control-ras-al-khaimah",
+        "title": "شركة مكافحة الأفاعي في رأس الخيمة"
+      },
+      {
+        "id": 6751,
+        "slug": "scorpion-control-ras-al-khaimah",
+        "title": "شركة مكافحة العقارب في رأس الخيمة"
+      },
+      {
+        "id": 6759,
+        "slug": "flea-control-ras-al-khaimah",
+        "title": "شركة مكافحة البراغيث في رأس الخيمة"
+      },
+      {
+        "id": 6761,
+        "slug": "lizard-control-ras-al-khaimah",
+        "title": "شركة مكافحة الوزغ (البرص) في رأس الخيمة"
+      },
+      {
+        "id": 6763,
+        "slug": "bird-control-ras-al-khaimah",
+        "title": "شركة مكافحة الطيور في رأس الخيمة"
+      },
+      {
+        "id": 6765,
+        "slug": "mosquito-fly-control-ras-al-khaimah",
+        "title": "شركة مكافحة البعوض والذباب في رأس الخيمة"
+      },
+      {
+        "id": 6766,
+        "slug": "pigeon-net-installation-ras-al-khaimah",
+        "title": "شركة تركيب شبك طارد للحمام في رأس الخيمة"
+      },
+      {
+        "id": 6775,
+        "slug": "pigeon-spikes-installation-ras-al-khaimah",
+        "title": "شركة تركيب مسامير طاردة للحمام في رأس الخيمة"
+      },
+      {
+        "id": 6776,
+        "slug": "bird-sound-device-ras-al-khaimah",
+        "title": "شركة تركيب أجهزة صوتية لطرد الطيور في رأس الخيمة"
+      },
+      {
+        "id": 6778,
+        "slug": "steam-disinfection-ras-al-khaimah",
+        "title": "شركة التعقيم بالبخار في رأس الخيمة"
+      },
+      {
+        "id": 6781,
+        "slug": "chlorine-disinfection-ras-al-khaimah",
+        "title": "شركة التعقيم بالكلور في رأس الخيمة"
+      },
+      {
+        "id": 6784,
+        "slug": "ozone-disinfection-ras-al-khaimah",
+        "title": "شركة التعقيم بالأوزون في رأس الخيمة"
+      },
+      {
+        "id": 6790,
+        "slug": "crawling-pest-control-fujairah",
+        "title": "شركة مكافحة الحشرات الزاحفة في الفجيرة"
+      },
+      {
+        "id": 6791,
+        "slug": "flying-pest-control-fujairah",
+        "title": "شركة مكافحة الحشرات الطائرة في الفجيرة"
+      },
+      {
+        "id": 6792,
+        "slug": "termite-control-fujairah",
+        "title": "شركة مكافحة النمل الأبيض (الرمة) في الفجيرة"
+      },
+      {
+        "id": 6794,
+        "slug": "ant-control-fujairah",
+        "title": "شركة مكافحة النمل الأسود والأحمر في الفجيرة"
+      },
+      {
+        "id": 6797,
+        "slug": "cockroach-control-fujairah",
+        "title": "شركة مكافحة الصراصير في الفجيرة"
+      },
+      {
+        "id": 6805,
+        "slug": "bed-bug-control-fujairah",
+        "title": "شركة مكافحة بق الفراش في الفجيرة"
+      },
+      {
+        "id": 6806,
+        "slug": "rodent-control-fujairah",
+        "title": "شركة مكافحة الفئران والقوارض في الفجيرة"
+      },
+      {
+        "id": 6807,
+        "slug": "snake-control-fujairah",
+        "title": "شركة مكافحة الأفاعي في الفجيرة"
+      },
+      {
+        "id": 6809,
+        "slug": "scorpion-control-fujairah",
+        "title": "شركة مكافحة العقارب في الفجيرة"
+      },
+      {
+        "id": 6812,
+        "slug": "flea-control-fujairah",
+        "title": "شركة مكافحة البراغيث في الفجيرة"
+      },
+      {
+        "id": 6820,
+        "slug": "lizard-control-fujairah",
+        "title": "شركة مكافحة الوزغ (البرص) في الفجيرة"
+      },
+      {
+        "id": 6823,
+        "slug": "bird-control-fujairah",
+        "title": "شركة مكافحة الطيور في الفجيرة"
+      },
+      {
+        "id": 6825,
+        "slug": "mosquito-fly-control-fujairah",
+        "title": "شركة مكافحة البعوض والذباب في الفجيرة"
+      },
+      {
+        "id": 6828,
+        "slug": "pigeon-net-installation-fujairah",
+        "title": "شركة تركيب شبك طارد للحمام في الفجيرة"
+      },
+      {
+        "id": 6831,
+        "slug": "pigeon-spikes-installation-fujairah",
+        "title": "شركة تركيب مسامير طاردة للحمام في الفجيرة"
+      },
+      {
+        "id": 6834,
+        "slug": "bird-sound-device-fujairah",
+        "title": "شركة تركيب أجهزة صوتية لطرد الطيور في الفجيرة"
+      },
+      {
+        "id": 6835,
+        "slug": "steam-disinfection-fujairah",
+        "title": "شركة التعقيم بالبخار في الفجيرة"
+      },
+      {
+        "id": 6837,
+        "slug": "chlorine-disinfection-fujairah",
+        "title": "شركة التعقيم بالكلور في الفجيرة"
+      },
+      {
+        "id": 6839,
+        "slug": "ozone-disinfection-fujairah",
+        "title": "شركة التعقيم بالأوزون في الفجيرة"
+      },
+      {
+        "id": 6841,
+        "slug": "crawling-pest-control-umm-al-quwain",
+        "title": "شركة مكافحة الحشرات الزاحفة في أم القيوين"
+      },
+      {
+        "id": 6844,
+        "slug": "flying-pest-control-umm-al-quwain",
+        "title": "شركة مكافحة الحشرات الطائرة في أم القيوين"
+      },
+      {
+        "id": 6846,
+        "slug": "termite-control-umm-al-quwain",
+        "title": "شركة مكافحة النمل الأبيض (الرمة) في أم القيوين"
+      },
+      {
+        "id": 6848,
+        "slug": "ant-control-umm-al-quwain",
+        "title": "شركة مكافحة النمل الأسود والأحمر في أم القيوين"
+      },
+      {
+        "id": 6850,
+        "slug": "cockroach-control-umm-al-quwain",
+        "title": "شركة مكافحة الصراصير في أم القيوين"
+      },
+      {
+        "id": 6852,
+        "slug": "bed-bug-control-umm-al-quwain",
+        "title": "شركة مكافحة بق الفراش في أم القيوين"
+      },
+      {
+        "id": 6854,
+        "slug": "rodent-control-umm-al-quwain",
+        "title": "شركة مكافحة الفئران والقوارض في أم القيوين"
+      },
+      {
+        "id": 6855,
+        "slug": "snake-control-umm-al-quwain",
+        "title": "شركة مكافحة الأفاعي في أم القيوين"
+      },
+      {
+        "id": 6856,
+        "slug": "scorpion-control-umm-al-quwain",
+        "title": "شركة مكافحة العقارب في أم القيوين"
+      },
+      {
+        "id": 6857,
+        "slug": "flea-control-umm-al-quwain",
+        "title": "شركة مكافحة البراغيث في أم القيوين"
+      },
+      {
+        "id": 6859,
+        "slug": "lizard-control-umm-al-quwain",
+        "title": "شركة مكافحة الوزغ (البرص) في أم القيوين"
+      },
+      {
+        "id": 6864,
+        "slug": "bird-control-umm-al-quwain",
+        "title": "شركة مكافحة الطيور في أم القيوين"
+      },
+      {
+        "id": 6865,
+        "slug": "mosquito-fly-control-umm-al-quwain",
+        "title": "شركة مكافحة البعوض والذباب في أم القيوين"
+      },
+      {
+        "id": 6866,
+        "slug": "pigeon-net-installation-umm-al-quwain",
+        "title": "شركة تركيب شبك طارد للحمام في أم القيوين"
+      },
+      {
+        "id": 6867,
+        "slug": "pigeon-spikes-installation-umm-al-quwain",
+        "title": "شركة تركيب مسامير طاردة للحمام في أم القيوين"
+      },
+      {
+        "id": 6869,
+        "slug": "bird-sound-device-umm-al-quwain",
+        "title": "شركة تركيب أجهزة صوتية لطرد الطيور في أم القيوين"
+      },
+      {
+        "id": 6874,
+        "slug": "steam-disinfection-umm-al-quwain",
+        "title": "شركة التعقيم بالبخار في أم القيوين"
+      },
+      {
+        "id": 6876,
+        "slug": "chlorine-disinfection-umm-al-quwain",
+        "title": "شركة التعقيم بالكلور في أم القيوين"
+      },
+      {
+        "id": 6879,
+        "slug": "ozone-disinfection-umm-al-quwain",
+        "title": "شركة التعقيم بالأوزون في أم القيوين"
+      },
+      {
+        "id": 6881,
+        "slug": "crawling-pest-control-al-ain",
+        "title": "شركة مكافحة الحشرات الزاحفة في العين"
+      },
+      {
+        "id": 6884,
+        "slug": "flying-pest-control-al-ain",
+        "title": "شركة مكافحة الحشرات الطائرة في العين"
+      },
+      {
+        "id": 6890,
+        "slug": "termite-control-al-ain",
+        "title": "شركة مكافحة النمل الأبيض (الرمة) في العين"
+      },
+      {
+        "id": 6893,
+        "slug": "ant-control-al-ain",
+        "title": "شركة مكافحة النمل الأسود والأحمر في العين"
+      },
+      {
+        "id": 6896,
+        "slug": "cockroach-control-al-ain",
+        "title": "شركة مكافحة الصراصير في العين"
+      },
+      {
+        "id": 6899,
+        "slug": "bed-bug-control-al-ain",
+        "title": "شركة مكافحة بق الفراش في العين"
+      },
+      {
+        "id": 6901,
+        "slug": "rodent-control-al-ain",
+        "title": "شركة مكافحة الفئران والقوارض في العين"
+      },
+      {
+        "id": 6907,
+        "slug": "snake-control-al-ain",
+        "title": "شركة مكافحة الأفاعي في العين"
+      },
+      {
+        "id": 6911,
+        "slug": "scorpion-control-al-ain",
+        "title": "شركة مكافحة العقارب في العين"
+      },
+      {
+        "id": 6914,
+        "slug": "flea-control-al-ain",
+        "title": "شركة مكافحة البراغيث في العين"
+      },
+      {
+        "id": 6916,
+        "slug": "lizard-control-al-ain",
+        "title": "شركة مكافحة الوزغ (البرص) في العين"
+      },
+      {
+        "id": 6918,
+        "slug": "bird-control-al-ain",
+        "title": "شركة مكافحة الطيور في العين"
+      },
+      {
+        "id": 6925,
+        "slug": "mosquito-fly-control-al-ain",
+        "title": "شركة مكافحة البعوض والذباب في العين"
+      },
+      {
+        "id": 6927,
+        "slug": "pigeon-net-installation-al-ain",
+        "title": "شركة تركيب شبك طارد للحمام في العين"
+      },
+      {
+        "id": 6929,
+        "slug": "pigeon-spikes-installation-al-ain",
+        "title": "شركة تركيب مسامير طاردة للحمام في العين"
+      },
+      {
+        "id": 6932,
+        "slug": "bird-sound-device-al-ain",
+        "title": "شركة تركيب أجهزة صوتية لطرد الطيور في العين"
+      },
+      {
+        "id": 6935,
+        "slug": "steam-disinfection-al-ain",
+        "title": "شركة التعقيم بالبخار في العين"
+      },
+      {
+        "id": 6941,
+        "slug": "chlorine-disinfection-al-ain",
+        "title": "شركة التعقيم بالكلور في العين"
+      },
+      {
+        "id": 6943,
+        "slug": "ozone-disinfection-al-ain",
+        "title": "شركة التعقيم بالأوزون في العين"
+      },
+      {
+        "id": 10474,
+        "slug": "pest-control-khor-fakkan",
+        "title": "شركة مكافحة حشرات في خورفكان"
+      },
+      {
+        "id": 10893,
+        "slug": "%d8%aa%d9%86%d8%b8%d9%8a%d9%81-%d9%88%d8%aa%d8%b9%d9%82%d9%8a%d9%85",
+        "title": "تنظيف وتعقيم"
+      },
+      {
+        "id": 10894,
+        "slug": "%d9%85%d9%83%d8%a7%d9%81%d8%ad%d8%a9-%d8%a7%d9%84%d8%ad%d8%b4%d8%b1%d8%a7%d8%aa",
+        "title": "مكافحة الحشرات"
+      },
+      {
+        "id": 12203,
+        "slug": "pest-control-company-sharjah",
+        "title": "Pest Control Company in Sharjah"
+      },
+      {
+        "id": 12204,
+        "slug": "pest-control-company-dubai",
+        "title": "Pest Control Company in Dubai"
+      },
+      {
+        "id": 12205,
+        "slug": "pest-control-company-abu-dhabi",
+        "title": "Pest Control Company in Abu Dhabi"
+      },
+      {
+        "id": 12206,
+        "slug": "pest-control-company-ajman",
+        "title": "Pest Control Company in Ajman"
+      },
+      {
+        "id": 12207,
+        "slug": "pest-control-company-ras-al-khaimah",
+        "title": "Pest Control Company in Ras Al Khaimah"
+      },
+      {
+        "id": 12208,
+        "slug": "pest-control-company-umm-al-quwain",
+        "title": "Pest Control Company in Umm Al Quwain"
+      }
+    ]
+  }
+}
