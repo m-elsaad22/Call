@@ -1,0 +1,29 @@
+{
+  "task": "Copy Abu Dhabi / Al Ain drain phone onto remaining UAE drain pages",
+  "source": {
+    "call": "+971565353266",
+    "whatsapp": "971565353266",
+    "seo_local": "0565353266",
+    "posts": [
+      {"id": 1783, "slug": "sewer-wiring-abu-dhabi", "title": "شركة تسليك مجاري في أبوظبي"},
+      {"id": 1785, "slug": "sewerage-plumbing-company-in-al-ain", "title": "شركة تسليك مجاري في العين"}
+    ]
+  },
+  "replaced_from": "+971505896090 / 0505896090",
+  "updated": [
+    {"id": 448, "slug": "sewerage-plumbing-dubai", "title": "شركة تسليك المجاري في دبي"},
+    {"id": 451, "slug": "sewerage-plumbing-sharjah", "title": "شركة تسليك المجاري في الشارقة"},
+    {"id": 454, "slug": "sewer-plumbing-ajman", "title": "شركة تسليك مجاري في عجمان"},
+    {"id": 458, "slug": "umm-al-quwain-sewage-wiring", "title": "شركة تسليك المجاري في أم القيوين"},
+    {"id": 461, "slug": "ras-al-khaimah-sewage-wiring-company", "title": "شركة تسليك المجاري في رأس الخيمة"},
+    {"id": 464, "slug": "sewer-wiring-company-in-fujairah", "title": "شركة تسليك مجاري في الفجيرة"}
+  ],
+  "untouched": [
+    {"id": 1783, "reason": "source Abu Dhabi"},
+    {"id": 1785, "reason": "source Al Ain"},
+    {"id": 3182, "reason": "Doha is not a UAE emirate"},
+    {"id": 10281, "reason": "kitchen drain Sharjah already had 0565353266"}
+  ],
+  "fields": ["rukn_call_number", "rukn_wa_number", "rank_math_title", "kayan_track_seo_title_backup"],
+  "live_verified": true
+}
