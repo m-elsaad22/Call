@@ -1,0 +1,53 @@
+{
+  "connected_at": "2026-12-15T20:48:46Z",
+  "country": "eg",
+  "base": "https://www.rukn-eltatawer.com/eg",
+  "site": {
+    "name": "ركن التطور - مصر",
+    "url": "https://www.rukn-eltatawer.com/eg",
+    "home": "https://www.rukn-eltatawer.com/eg",
+    "wp_json_ok": true,
+    "wp_json_status": 200,
+    "namespaces": [
+      "oembed/1.0",
+      "litespeed/v1",
+      "litespeed/v3",
+      "rankmath/v1",
+      "rankmath/v1/setupWizard",
+      "wpvibe/v1",
+      "pll/v1",
+      "kayan/v1",
+      "rankmath/v1/ai-visibility",
+      "rankmath/v1/ca",
+      "rankmath/v1/an",
+      "rankmath/v1/in",
+      "rankmath/v1/status",
+      "ai/v1",
+      "wp/v2",
+      "wp-site-health/v1",
+      "wp-block-editor/v1",
+      "wp-abilities/v1"
+    ],
+    "has_wpvibe": true,
+    "has_kayan": true,
+    "has_code_snippets": false
+  },
+  "auth": {
+    "authenticated": true,
+    "users_me_status": 200,
+    "user_source": "WP_USER_EG",
+    "password_source": "WP_APP_PASS_EG",
+    "user": {
+      "authenticated": true,
+      "id": 5,
+      "slug": "melsaad",
+      "roles": null
+    }
+  },
+  "catalog": {
+    "posts_total": 860,
+    "pages_total": 7,
+    "posts_status": 200,
+    "pages_status": 200
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "connected_at": "2026-12-15T20:39:35Z",
+  "connected_at": "2026-12-15T20:48:28Z",
   "country": "sa",
   "base": "https://www.rukn-eltatawer.com/sa",
   "site": {
@@ -35,7 +35,9 @@
   },
   "auth": {
     "authenticated": true,
-    "credential_source": "WP_APP_PASS_SA",
+    "users_me_status": 200,
+    "user_source": "WP_USER",
+    "password_source": "WP_APP_PASS_SA",
     "user": {
       "authenticated": true,
       "id": 8,

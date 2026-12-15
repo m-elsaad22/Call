@@ -1,0 +1,54 @@
+{
+  "connected_at": "2026-12-15T20:48:43Z",
+  "country": "om",
+  "base": "https://www.rukn-eltatawer.com/om",
+  "site": {
+    "name": "ركن التطور عُمان",
+    "url": "https://www.rukn-eltatawer.com/om",
+    "home": "https://www.rukn-eltatawer.com/om",
+    "wp_json_ok": true,
+    "wp_json_status": 200,
+    "namespaces": [
+      "oembed/1.0",
+      "litespeed/v1",
+      "litespeed/v3",
+      "rukn/v1",
+      "rankmath/v1",
+      "rankmath/v1/setupWizard",
+      "rukn-seo/v1",
+      "kayan/v1",
+      "rankmath/v1/ai-visibility",
+      "rankmath/v1/ca",
+      "rankmath/v1/an",
+      "rankmath/v1/in",
+      "rankmath/v1/status",
+      "code-snippets/v1",
+      "mcp",
+      "wp/v2",
+      "wp-site-health/v1",
+      "wp-block-editor/v1",
+      "wp-abilities/v1"
+    ],
+    "has_wpvibe": false,
+    "has_kayan": true,
+    "has_code_snippets": true
+  },
+  "auth": {
+    "authenticated": true,
+    "users_me_status": 200,
+    "user_source": "WP_USER_OM",
+    "password_source": "WP_APP_PASS_OM",
+    "user": {
+      "authenticated": true,
+      "id": 2,
+      "slug": "admin",
+      "roles": null
+    }
+  },
+  "catalog": {
+    "posts_total": 1648,
+    "pages_total": 9,
+    "posts_status": 200,
+    "pages_status": 200
+  }
+}

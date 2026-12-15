@@ -1,0 +1,53 @@
+{
+  "connected_at": "2026-12-15T20:48:32Z",
+  "country": "qa",
+  "base": "https://www.rukn-eltatawer.com/qa",
+  "site": {
+    "name": "شركة ركن التطور - قطر",
+    "url": "https://www.rukn-eltatawer.com/qa",
+    "home": "https://www.rukn-eltatawer.com/qa",
+    "wp_json_ok": true,
+    "wp_json_status": 200,
+    "namespaces": [
+      "oembed/1.0",
+      "litespeed/v1",
+      "litespeed/v3",
+      "rankmath/v1",
+      "rankmath/v1/setupWizard",
+      "pll/v1",
+      "rukn-qa/v1",
+      "kayan/v1",
+      "rankmath/v1/ai-visibility",
+      "rankmath/v1/ca",
+      "rankmath/v1/an",
+      "rankmath/v1/in",
+      "rankmath/v1/status",
+      "code-snippets/v1",
+      "wp/v2",
+      "wp-site-health/v1",
+      "wp-block-editor/v1",
+      "wp-abilities/v1"
+    ],
+    "has_wpvibe": false,
+    "has_kayan": true,
+    "has_code_snippets": true
+  },
+  "auth": {
+    "authenticated": true,
+    "users_me_status": 200,
+    "user_source": "WP_USER",
+    "password_source": "WP_APP_PASS_QA",
+    "user": {
+      "authenticated": true,
+      "id": 8,
+      "slug": "admin",
+      "roles": null
+    }
+  },
+  "catalog": {
+    "posts_total": 2021,
+    "pages_total": 19,
+    "posts_status": 200,
+    "pages_status": 200
+  }
+}
