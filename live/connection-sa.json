@@ -1,0 +1,52 @@
+{
+  "connected_at": "2026-12-15T20:39:35Z",
+  "country": "sa",
+  "base": "https://www.rukn-eltatawer.com/sa",
+  "site": {
+    "name": "شركة ركن التطور - السعودية",
+    "url": "https://www.rukn-eltatawer.com/sa",
+    "home": "https://www.rukn-eltatawer.com/sa",
+    "wp_json_ok": true,
+    "wp_json_status": 200,
+    "namespaces": [
+      "oembed/1.0",
+      "atfp-translate",
+      "litespeed/v1",
+      "litespeed/v3",
+      "rankmath/v1",
+      "rankmath/v1/setupWizard",
+      "pll/v1",
+      "rukn/v1",
+      "kayan/v1",
+      "rankmath/v1/ai-visibility",
+      "rankmath/v1/ca",
+      "rankmath/v1/an",
+      "rankmath/v1/in",
+      "rankmath/v1/status",
+      "code-snippets/v1",
+      "wp/v2",
+      "wp-site-health/v1",
+      "wp-block-editor/v1",
+      "wp-abilities/v1"
+    ],
+    "has_wpvibe": false,
+    "has_kayan": true,
+    "has_code_snippets": true
+  },
+  "auth": {
+    "authenticated": true,
+    "credential_source": "WP_APP_PASS_SA",
+    "user": {
+      "authenticated": true,
+      "id": 8,
+      "slug": "admin",
+      "roles": null
+    }
+  },
+  "catalog": {
+    "posts_total": 2014,
+    "pages_total": 26,
+    "posts_status": 200,
+    "pages_status": 200
+  }
+}
