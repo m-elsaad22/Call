@@ -1,5 +1,5 @@
 {
-  "connected_at": "2026-12-15T20:32:57Z",
+  "connected_at": "2026-12-15T20:36:56Z",
   "site": {
     "requested": "https://rukn-eltatawer.com",
     "canonical": "https://www.rukn-eltatawer.com",
@@ -582,7 +582,79 @@
     }
   },
   "auth": {
-    "wpvibe_authenticated": false,
-    "wpvibe_site_info": null
+    "wpvibe_authenticated": true,
+    "wpvibe_site_info": {
+      "ok": true,
+      "status": 200,
+      "error": null,
+      "data": {
+        "connected_user": {
+          "authenticated": true,
+          "roles": [
+            "administrator"
+          ],
+          "caps": {
+            "manage_options": true,
+            "edit_theme_options": true,
+            "edit_posts": true,
+            "publish_posts": true,
+            "upload_files": true,
+            "activate_plugins": true
+          }
+        },
+        "site_name": "ركن التطور",
+        "site_url": "https://www.rukn-eltatawer.com",
+        "wp_version": "7.2",
+        "php_version": "8.3.35",
+        "wpvibe_plugin_version": "1.24.3",
+        "features": [
+          "content_edit",
+          "content_search",
+          "code_snippet",
+          "code_snippet_dormant",
+          "beaver_save",
+          "breakdance_save",
+          "bricks_save",
+          "armor",
+          "authorize_mint",
+          "op_proof",
+          "op_proof_v2",
+          "detached_ops",
+          "connection_readiness",
+          "connection_status",
+          "svg_sanitize",
+          "content_read_range",
+          "content_edit_batch"
+        ],
+        "active_theme": {
+          "name": "KAYAN Theme",
+          "stylesheet": "kayan-theme",
+          "template": "kayan-theme",
+          "version": "1.4.28",
+          "wpvibe_authored": false,
+          "uses_tailwind": false,
+          "templates_present": [
+            "index.php",
+            "functions.php",
+            "style.css"
+          ],
+          "templates_missing": [
+            "single.php",
+            "page.php",
+            "archive.php",
+            "404.php",
+            "search.php"
+          ]
+        },
+        "plugins": {
+          "count": 18
+        },
+        "themes": {
+          "count": 3
+        },
+        "wp_cli_available": true,
+        "wp_cli_version": null
+      }
+    }
   }
 }

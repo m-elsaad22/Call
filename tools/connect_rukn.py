@@ -264,10 +264,29 @@ def connect(user: str | None = None, password: str | None = None) -> dict[str, A
             "ok": info["ok"],
             "status": info["status"],
             "error": info["error"],
-            "data": info.get("data") if info["ok"] else _safe_error(info.get("data")),
+            "data": _sanitize_site_info(info.get("data")) if info["ok"] else _safe_error(info.get("data")),
         }
 
     return snapshot
+
+
+def _sanitize_site_info(data: Any) -> Any:
+    """Drop credentials-adjacent identity fields before writing snapshots to git."""
+    if not isinstance(data, dict):
+        return data
+    out = dict(data)
+    connected = out.get("connected_user")
+    if isinstance(connected, dict):
+        out["connected_user"] = {
+            "authenticated": True,
+            "roles": connected.get("roles"),
+            "caps": connected.get("caps"),
+        }
+    for key in ("plugins", "themes"):
+        value = out.get(key)
+        if isinstance(value, list):
+            out[key] = {"count": len(value)}
+    return out
 
 
 def _safe_error(data: Any) -> Any:
