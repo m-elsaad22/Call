@@ -1,0 +1,176 @@
+{
+  "source": "https://www.rukn-eltatawer.com",
+  "theme": "kayan-theme",
+  "version": "1.4.28",
+  "file_count": 27,
+  "files": [
+    {
+      "path": "components/packs/#footer/part.php",
+      "bytes": 21115,
+      "sha256": "01b675d3128470d69a4fb357a316c744f288dd77ebd2085d69dcef9059d514fb",
+      "ae_size": 21115
+    },
+    {
+      "path": "components/packs/FieldsMachine/Enqueues.php",
+      "bytes": 5319,
+      "sha256": "e9b8f9840610c4c5c736c3598af877734abcd1fe03b7e929b6250423ca1d4fd4",
+      "ae_size": 5319
+    },
+    {
+      "path": "components/packs/FieldsMachine/FieldsContext/Widgets.php",
+      "bytes": 4556,
+      "sha256": "7b4a116ff4bac2b57c2520d00e8628ebd1e0134634cc6aa68c99ef511c595614",
+      "ae_size": 4556
+    },
+    {
+      "path": "components/packs/FieldsMachine/Parts/open_widgets_UI.php",
+      "bytes": 3525,
+      "sha256": "05c1f17586b24ae08ec67fbbb873860ff3a27a8fcc49098bb155dcd7bbef9fe4",
+      "ae_size": 3525
+    },
+    {
+      "path": "components/packs/FieldsMachine/SetupFields/ThemeOptions/locale.php",
+      "bytes": 3643,
+      "sha256": "e37caf02f963e29f4bd6987cf267eef35da1cd960b620ef65923402e9d85f337",
+      "ae_size": 3643
+    },
+    {
+      "path": "components/packs/FieldsMachine/UI/Custom-Setup.js",
+      "bytes": 166929,
+      "sha256": "6d4a3205c226785bc2d74df4d1a089899b9512fb7e9a77811f29bdff0f0391ca",
+      "ae_size": 166929
+    },
+    {
+      "path": "components/packs/FieldsMachine/UI/css/admin-mobile.css",
+      "bytes": 16562,
+      "sha256": "6f09837faffb338eb005fc2d7df1c3abb5ab39478a1761ec0aaa4f8ad6778a3d",
+      "ae_size": 16562
+    },
+    {
+      "path": "components/packs/FieldsMachine/UI/css/admin-ui-fixes.css",
+      "bytes": 6078,
+      "sha256": "66fd52ac78ea74da157b3a31d206de3f2910178fc26a7acc4f51e69177c62131",
+      "ae_size": 6078
+    },
+    {
+      "path": "components/packs/RuknContact/setup.php",
+      "bytes": 17990,
+      "sha256": "aa2d3e4f79f83c49f7357a85a1d4c77ef43037a50540f5c48236b0a639055716",
+      "ae_size": 17990
+    },
+    {
+      "path": "components/packs/kayan-cc-sync/setup.php",
+      "bytes": 1404,
+      "sha256": "0c2e0ade74f203ae55c8aa8c50bb169beef101550db7205a7c9bf42a370c8353",
+      "ae_size": 1404
+    },
+    {
+      "path": "components/packs/kayan-i18n/countries.php",
+      "bytes": 5239,
+      "sha256": "29baa695407c6507c3ea1f6c41ba33a1fab89be41228013c06d5bcc27eabd932",
+      "ae_size": 5239
+    },
+    {
+      "path": "components/packs/kayan-i18n/helpers.php",
+      "bytes": 21285,
+      "sha256": "13cdedfb9690e0fdcbf30381d7ea1003b5bf8b0609d8777294ca77e1efdf4c37",
+      "ae_size": 21285
+    },
+    {
+      "path": "components/packs/kayan-i18n/setup.php",
+      "bytes": 5626,
+      "sha256": "d6c43bbff25654fea40a66c4594f85eed9128519a0c714a102f48e16bac12281",
+      "ae_size": 5626
+    },
+    {
+      "path": "components/packs/kayan-i18n/switcher.php",
+      "bytes": 8611,
+      "sha256": "27c711f4b8b3f2015aa60ed23369f68f2b8f78f69ab40aab787fda62d6d1c290",
+      "ae_size": 8611
+    },
+    {
+      "path": "components/packs/kayan-seo/setup.php",
+      "bytes": 7009,
+      "sha256": "9a81b1e175f56911c4a2dcbbf947e0481c180388bfb46ce5eddbbce1c8c5974a",
+      "ae_size": 7009
+    },
+    {
+      "path": "components/packs/kayan-stabilization/helpers.php",
+      "bytes": 2544,
+      "sha256": "26335e2dd37d0a4d07e61927669fdaaf2e210976cdc3260c339525b8bfb4f0e2",
+      "ae_size": 2544
+    },
+    {
+      "path": "components/packs/kayan-track/admin/css/track-admin.css",
+      "bytes": 11145,
+      "sha256": "2ac8533a258909fee209b622c2a8529aa0b2d45558119b089187542d9768585a",
+      "ae_size": 11145
+    },
+    {
+      "path": "components/packs/kayan-track/admin/js/track-admin.js",
+      "bytes": 52642,
+      "sha256": "d6816a8ab0f0a95f6d508be2b3111294e02864166809ab0de40c35b08344f54d",
+      "ae_size": 52642
+    },
+    {
+      "path": "components/packs/kayan-track/admin/views/dashboard-app.php",
+      "bytes": 3746,
+      "sha256": "b240940049817f5a59b2640963748787092a2256f73dd38d881a3ef28375d2de",
+      "ae_size": 3746
+    },
+    {
+      "path": "components/packs/kayan-track/includes/class-kayan-number-purge.php",
+      "bytes": 9551,
+      "sha256": "09202610d358f89f7f2a6f8f6274046fcab3d4258b6b8afd4582d8b35fedfac6",
+      "ae_size": 9551
+    },
+    {
+      "path": "components/packs/kayan-track/includes/class-kayan-seo-titles.php",
+      "bytes": 6962,
+      "sha256": "3e76b7a6b3d9a58b556cfa4b7f6d919b31031599684bbf196fd2639b8496e340",
+      "ae_size": 6962
+    },
+    {
+      "path": "components/packs/kayan-track/includes/class-kayan-tracker-admin.php",
+      "bytes": 30233,
+      "sha256": "3ffc091d586f1f4129f50a5255c7ce7768f0c12229921cba5627c4d3809f3e96",
+      "ae_size": 30233
+    },
+    {
+      "path": "components/packs/kayan-track/setup.php",
+      "bytes": 1324,
+      "sha256": "1e1949a646eb8eb97aea5391ac1897a462887708d8b227cf00abaf3aef5ac707",
+      "ae_size": 1324
+    },
+    {
+      "path": "components/packs/kayan-ui/helpers.php",
+      "bytes": 11506,
+      "sha256": "777ad7d5337fe2a48f25bcf5a13e50bdaf394e3bcef8739fa41ea0c701d4b1c2",
+      "ae_size": 11506
+    },
+    {
+      "path": "components/packs/kayan-ui/setup.php",
+      "bytes": 3037,
+      "sha256": "b4f1257191f4e4400e95088e55e6b5a684a1eb9bbe7cc314030bfa866be59cd1",
+      "ae_size": 3037
+    },
+    {
+      "path": "components/packs/schema/setup.php",
+      "bytes": 26829,
+      "sha256": "b0057736b684153bc507b01e7c8232619ec0943628f336a3f64adbd4d53072ff",
+      "ae_size": 26829
+    },
+    {
+      "path": "components/packs/taxonomies/setup.php",
+      "bytes": 3219,
+      "sha256": "6395560860102986913d1b9de0cf7d1e739cbcc28bd67cbb8627bece07436510",
+      "ae_size": 3219
+    }
+  ],
+  "targets": [
+    "kw",
+    "bh",
+    "eg"
+  ],
+  "note": "SA/QA/OM lack WPVibe; require unlock or WPVibe install before file sync"
+}
