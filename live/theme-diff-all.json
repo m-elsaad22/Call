@@ -1,0 +1,151 @@
+{
+  "sa": {
+    "theme": "kayan-theme",
+    "editable": true,
+    "only_ae": [],
+    "only_cc": [],
+    "size_diff": [
+      "components/packs/#footer/part.php",
+      "components/packs/RuknContact/error_log",
+      "components/packs/RuknContact/setup.php",
+      "components/packs/kayan-seo/setup.php",
+      "components/packs/kayan-stabilization/helpers.php",
+      "components/packs/kayan-ui/helpers.php",
+      "components/packs/kayan-ui/setup.php",
+      "components/packs/schema/setup.php",
+      "components/packs/taxonomies/error_log",
+      "components/packs/taxonomies/setup.php"
+    ]
+  },
+  "qa": {
+    "theme": "kayan-theme",
+    "editable": true,
+    "only_ae": [],
+    "only_cc": [],
+    "size_diff": [
+      "components/packs/#footer/part.php",
+      "components/packs/RuknContact/error_log",
+      "components/packs/RuknContact/setup.php",
+      "components/packs/kayan-seo/setup.php",
+      "components/packs/kayan-stabilization/helpers.php",
+      "components/packs/kayan-ui/helpers.php",
+      "components/packs/kayan-ui/setup.php",
+      "components/packs/schema/setup.php",
+      "components/packs/taxonomies/error_log",
+      "components/packs/taxonomies/setup.php"
+    ]
+  },
+  "kw": {
+    "theme": "kayan-theme",
+    "editable": true,
+    "only_ae": [],
+    "only_cc": [],
+    "size_diff": [
+      "components/packs/#footer/part.php",
+      "components/packs/RuknContact/error_log",
+      "components/packs/RuknContact/setup.php",
+      "components/packs/kayan-seo/setup.php",
+      "components/packs/kayan-stabilization/helpers.php",
+      "components/packs/kayan-ui/helpers.php",
+      "components/packs/kayan-ui/setup.php",
+      "components/packs/schema/setup.php",
+      "components/packs/taxonomies/error_log",
+      "components/packs/taxonomies/setup.php"
+    ]
+  },
+  "bh": {
+    "theme": "kayan-theme",
+    "editable": true,
+    "only_ae": [
+      "components/packs/RuknContact/error_log",
+      "components/packs/taxonomies/error_log"
+    ],
+    "only_cc": [],
+    "size_diff": [
+      "components/packs/#footer/part.php",
+      "components/packs/RuknContact/setup.php",
+      "components/packs/kayan-seo/setup.php",
+      "components/packs/kayan-stabilization/helpers.php",
+      "components/packs/kayan-ui/helpers.php",
+      "components/packs/kayan-ui/setup.php",
+      "components/packs/schema/setup.php",
+      "components/packs/taxonomies/setup.php"
+    ]
+  },
+  "om": {
+    "theme": "kayan-theme",
+    "editable": true,
+    "only_ae": [
+      "components/packs/kayan-cc-sync/setup.php",
+      "components/packs/kayan-track/includes/class-kayan-number-purge.php",
+      "components/packs/kayan-track/includes/class-kayan-seo-titles.php"
+    ],
+    "only_cc": [],
+    "size_diff": [
+      "components/packs/#footer/part.php",
+      "components/packs/FieldsMachine/Enqueues.php",
+      "components/packs/FieldsMachine/FieldsContext/Widgets.php",
+      "components/packs/FieldsMachine/Parts/open_widgets_UI.php",
+      "components/packs/FieldsMachine/SetupFields/ThemeOptions/locale.php",
+      "components/packs/FieldsMachine/UI/Custom-Setup.js",
+      "components/packs/FieldsMachine/UI/css/admin-mobile.css",
+      "components/packs/FieldsMachine/UI/css/admin-ui-fixes.css",
+      "components/packs/RuknContact/error_log",
+      "components/packs/RuknContact/setup.php",
+      "components/packs/kayan-i18n/countries.php",
+      "components/packs/kayan-i18n/helpers.php",
+      "components/packs/kayan-i18n/setup.php",
+      "components/packs/kayan-i18n/switcher.php",
+      "components/packs/kayan-seo/setup.php",
+      "components/packs/kayan-stabilization/helpers.php",
+      "components/packs/kayan-track/admin/css/track-admin.css",
+      "components/packs/kayan-track/admin/js/track-admin.js",
+      "components/packs/kayan-track/admin/views/dashboard-app.php",
+      "components/packs/kayan-track/includes/class-kayan-tracker-admin.php",
+      "components/packs/kayan-track/setup.php",
+      "components/packs/kayan-ui/helpers.php",
+      "components/packs/kayan-ui/setup.php",
+      "components/packs/schema/setup.php",
+      "components/packs/taxonomies/error_log",
+      "components/packs/taxonomies/setup.php"
+    ]
+  },
+  "eg": {
+    "theme": "kayan-theme",
+    "editable": true,
+    "only_ae": [
+      "components/packs/RuknContact/error_log",
+      "components/packs/kayan-cc-sync/setup.php",
+      "components/packs/kayan-track/includes/class-kayan-number-purge.php",
+      "components/packs/kayan-track/includes/class-kayan-seo-titles.php",
+      "components/packs/taxonomies/error_log"
+    ],
+    "only_cc": [],
+    "size_diff": [
+      "components/packs/#footer/part.php",
+      "components/packs/FieldsMachine/Enqueues.php",
+      "components/packs/FieldsMachine/FieldsContext/Widgets.php",
+      "components/packs/FieldsMachine/Parts/open_widgets_UI.php",
+      "components/packs/FieldsMachine/SetupFields/ThemeOptions/locale.php",
+      "components/packs/FieldsMachine/UI/Custom-Setup.js",
+      "components/packs/FieldsMachine/UI/css/admin-mobile.css",
+      "components/packs/FieldsMachine/UI/css/admin-ui-fixes.css",
+      "components/packs/RuknContact/setup.php",
+      "components/packs/kayan-i18n/countries.php",
+      "components/packs/kayan-i18n/helpers.php",
+      "components/packs/kayan-i18n/setup.php",
+      "components/packs/kayan-i18n/switcher.php",
+      "components/packs/kayan-seo/setup.php",
+      "components/packs/kayan-stabilization/helpers.php",
+      "components/packs/kayan-track/admin/css/track-admin.css",
+      "components/packs/kayan-track/admin/js/track-admin.js",
+      "components/packs/kayan-track/admin/views/dashboard-app.php",
+      "components/packs/kayan-track/includes/class-kayan-tracker-admin.php",
+      "components/packs/kayan-track/setup.php",
+      "components/packs/kayan-ui/helpers.php",
+      "components/packs/kayan-ui/setup.php",
+      "components/packs/schema/setup.php",
+      "components/packs/taxonomies/setup.php"
+    ]
+  }
+}
