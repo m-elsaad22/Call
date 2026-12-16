@@ -1,0 +1,73 @@
+{
+  "task": "Add +971544232409 / 0544232409 on paint, decor, and gypsum articles across UAE emirates",
+  "call": "+971544232409",
+  "whatsapp": "971544232409",
+  "seo_local": "0544232409",
+  "fields": ["rukn_call_number", "rukn_wa_number", "whatsapp_number", "rukn_call_state", "rukn_wa_state", "rank_math_title", "kayan_track_seo_title_backup"],
+  "updated_count": 42,
+  "live_verified": true,
+  "updated": {
+    "صبغ": [
+      {"id": 2163, "slug": "dyeing-abu-dhabi", "title": "شركة صبغ في أبوظبي"},
+      {"id": 2161, "slug": "dyeing-in-dubai", "title": "شركة صبغ في دبي"},
+      {"id": 2165, "slug": "dyeing-in-sharjah", "title": "شركة صبغ في الشارقة"},
+      {"id": 2167, "slug": "dyeing-in-al-ain", "title": "شركة صبغ في العين"},
+      {"id": 2175, "slug": "dyeing-in-ajman", "title": "شركة صبغ في عجمان"},
+      {"id": 2171, "slug": "dyeing-umm-al-quwain", "title": "شركة صبغ في أم القيوين"},
+      {"id": 2173, "slug": "dyeing-ras-al-khaimah", "title": "شركة صبغ في راس الخيمة"},
+      {"id": 2169, "slug": "dyeing-fujairah", "title": "شركة صبغ في الفجيرة"}
+    ],
+    "دهانات": [
+      {"id": 305, "slug": "paints-company-in-dubai", "title": "شركة دهانات في دبي"}
+    ],
+    "عامل دهانات": [
+      {"id": 5864, "slug": "painter-abu-dhabi", "title": "عامل دهانات في أبوظبي"},
+      {"id": 5869, "slug": "painter-dubai", "title": "عامل دهانات في دبي"},
+      {"id": 5874, "slug": "painter-sharjah", "title": "عامل دهانات في الشارقة"},
+      {"id": 5899, "slug": "painter-al-ain", "title": "عامل دهانات في العين"},
+      {"id": 5879, "slug": "painter-ajman", "title": "عامل دهانات في عجمان"},
+      {"id": 5894, "slug": "painter-umm-al-quwain", "title": "عامل دهانات في أم القيوين"},
+      {"id": 6938, "slug": "painter-ras-al-khaimah", "title": "عامل دهانات في رأس الخيمة"},
+      {"id": 5889, "slug": "painter-fujairah", "title": "عامل دهانات في الفجيرة"}
+    ],
+    "تصميم وتنفيذ ديكورات": [
+      {"id": 3050, "slug": "shrkh-dykwrat-fy-dby", "title": "شركة ديكورات في دبي"}
+    ],
+    "تركيب جبس بورد": [
+      {"id": 69, "slug": "installing-gypsum-boards-in-abu-dhabi", "title": "شركة تركيب جبس بورد في أبوظبي"},
+      {"id": 99, "slug": "gypsum-board-installation-in-dubai", "title": "شركة تركيب جبس بورد في دبي"},
+      {"id": 771, "slug": "sharjah-gypsum-board-installation-company", "title": "شركة تركيب جبس بورد في الشارقة"},
+      {"id": 773, "slug": "al-ain-gypsum-board-installation-company", "title": "شركة تركيب جبس بورد في العين"},
+      {"id": 2153, "slug": "gypsum-board-installation-ajman-2", "title": "شركة تركيب جبس بورد في عجمان"},
+      {"id": 2155, "slug": "installation-of-gypsum-board-umm-al-quwain", "title": "شركة تركيب جبس بورد في أم القيوين"},
+      {"id": 2157, "slug": "installation-of-gypsum-board-ras-al-khaimah", "title": "شركة تركيب جبس بورد في رأس الخيمة"},
+      {"id": 2159, "slug": "installation-of-gypsum-board-fujairah", "title": "شركة تركيب جبس بورد في الفجيرة"}
+    ],
+    "تركيب أسقف جبسية / فورسيلنج": [
+      {"id": 6102, "slug": "false-ceiling-installation-abu-dhabi", "title": "شركة تركيب أسقف جبسية / فورسيلنج في أبوظبي"},
+      {"id": 6111, "slug": "false-ceiling-installation-dubai", "title": "شركة تركيب أسقف جبسية / فورسيلنج في دبي"},
+      {"id": 6120, "slug": "false-ceiling-installation-sharjah", "title": "شركة تركيب أسقف جبسية / فورسيلنج في الشارقة"},
+      {"id": 6209, "slug": "false-ceiling-installation-al-ain", "title": "شركة تركيب أسقف جبسية / فورسيلنج في العين"},
+      {"id": 6139, "slug": "false-ceiling-installation-ajman", "title": "شركة تركيب أسقف جبسية / فورسيلنج في عجمان"},
+      {"id": 6191, "slug": "false-ceiling-installation-umm-al-quwain", "title": "شركة تركيب أسقف جبسية / فورسيلنج في أم القيوين"},
+      {"id": 6156, "slug": "false-ceiling-installation-ras-al-khaimah", "title": "شركة تركيب أسقف جبسية / فورسيلنج في رأس الخيمة"},
+      {"id": 6173, "slug": "false-ceiling-installation-fujairah", "title": "شركة تركيب أسقف جبسية / فورسيلنج في الفجيرة"}
+    ],
+    "تركيب أسقف مستعارة": [
+      {"id": 6121, "slug": "suspended-ceiling-installation-abu-dhabi", "title": "شركة تركيب أسقف مستعارة في أبوظبي"},
+      {"id": 6137, "slug": "suspended-ceiling-installation-dubai", "title": "شركة تركيب أسقف مستعارة في دبي"},
+      {"id": 6157, "slug": "suspended-ceiling-installation-sharjah", "title": "شركة تركيب أسقف مستعارة في الشارقة"},
+      {"id": 6231, "slug": "suspended-ceiling-installation-al-ain", "title": "شركة تركيب أسقف مستعارة في العين"},
+      {"id": 6176, "slug": "suspended-ceiling-installation-ajman", "title": "شركة تركيب أسقف مستعارة في عجمان"},
+      {"id": 6222, "slug": "suspended-ceiling-installation-umm-al-quwain", "title": "شركة تركيب أسقف مستعارة في أم القيوين"},
+      {"id": 6194, "slug": "suspended-ceiling-installation-ras-al-khaimah", "title": "شركة تركيب أسقف مستعارة في رأس الخيمة"},
+      {"id": 6211, "slug": "suspended-ceiling-installation-fujairah", "title": "شركة تركيب أسقف مستعارة في الفجيرة"}
+    ]
+  },
+  "not_found_as_separate_posts": [
+    "دهانات داخلية",
+    "دهانات خارجية",
+    "فني جبس بورد",
+    "تصميم وتنفيذ ديكورات (no dedicated city hubs besides شركة ديكورات في دبي)"
+  ]
+}
