@@ -62,7 +62,8 @@ def http(method: str, url: str, cc: str, payload=None, timeout: int = 180):
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
     try:
         with urllib.request.urlopen(req, context=CTX, timeout=timeout) as resp:
-            return resp.status, json.loads(resp.read().decode())
+            raw = resp.read().decode()
+            return resp.status, (json.loads(raw) if raw.strip() else {})
     except urllib.error.HTTPError as exc:
         body = exc.read().decode(errors="replace")
         try:
