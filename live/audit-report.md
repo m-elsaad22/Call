@@ -50,7 +50,7 @@
 - كل المواقع عدا AE: `page_on_front = 0` (الرئيسية يولدها القالب، وتعمل)، وSA/OM/EG بلا صفحة للمدونة.
 - AE: التسجيل مفتوح للجميع (`users_can_register = 1`) والتعليقات مفتوحة. يفضل إغلاقهما.
 - إضافات زائدة أو مختلفة: KW (Add From Server Lite, Media Sync, Rukn CSV Bulk Importer)، BH (Really Simple Security, CSV importer)، EG (CSV importer، AI Provider for OpenAI)، OM (Rukn Oman SEO)، SA (Loco Translate)، AE فيها Site Kit وWPCode وAI.
-- robots.txt: KW وEG يعطيان 404. OM: خريطة الموقع مخصصة (`sitemap-core.xml` و`sitemap-posts.xml`).
+- robots.txt: KW وEG يعطيان 404 (غير مؤثر: الزواحف تقرأ `/robots.txt` الجذر فقط وهو يسرد خرائط كل الدول). OM: خريطة الموقع مخصصة (`sitemap-core.xml` و`sitemap-posts.xml`).
 - خريطة الموقع `wp-sitemap.xml` تعطي 404 في الكل (طبيعي لأن Rank Math يستخدم `sitemap_index.xml`).
 
 ## Rank Math والسيو (مقارنة بـ AE)
@@ -75,3 +75,9 @@
 3. تحويل الشبكة إلى Multisite مع Network Media Library: يحتاج دمج الـ7 مواقع في شبكة واحدة، وهو تغيير كبير وخطير ولا أنصح به.
 
 ملاحظة: QA بها فعليا نسخة من 656 وسيط من AE (نفس أسماء الملفات)، أي أنها مكررة بالفعل.
+
+## إصلاحات طُبقت بعد الفحص (وسائط وإعدادات فقط)
+
+- نص alt للصور الناقصة (`tools/fix_media_alt.py`): AE 6، SA 62، QA 43، KW 7، BH 9، OM 6، EG 6؛ إعادة الفحص = 0 صورة بلا alt. وفي QA استبدلت 9 نصوص alt قديمة تذكر دبي/أبوظبي باسم موقع قطر.
+- AE: `default_comment_status` = closed.
+- لم يُعدَّل: عناوين السيو، الأرقام، محتوى المقالات، الصور البارزة، الإضافات. `users_can_register` في AE محجوب من الـ API ويحتاج تغييرا يدويا من wp-admin > Settings > General.
