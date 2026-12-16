@@ -23,12 +23,15 @@ SERVICES = {
            ("عزل", "insulation-of-roofs-and-cabinets"), ("تكييف", "air-conditioner-maintenance-and-installation"),
            ("مسابح", "construction-and-maintenance-of-swimming-pools"), ("حدائق", "landscaping"),
            ("جبس", "gypsum-board-installation"), ("سباكة", "sewer-wiring"), ("تسليك", "sewer-wiring"),
-           ("تنظيف", "cleaning-and-sterilization"), ("حشرات", "pest-control")],
+           ("تنظيف", "cleaning-and-sterilization"), ("حشرات", "pest-control"),
+           ("أثاث", "furniture-moving-and-storage"), ("كهرباء", "electrical-works"),
+           ("صيانة", "general-maintenance")],
     "qa": [("تسرب", "water-leak-detection"), ("عزل", "insulation-of-roofs-and-cabinets"),
            ("تكييف", "air-conditioner-maintenance-and-installation"),
            ("مسابح", "construction-and-maintenance-of-swimming-pools"), ("حدائق", "landscaping"),
            ("جبس", "gypsum-board-installation"), ("سباكة", "sewer-wiring"), ("تسليك", "sewer-wiring"),
-           ("تنظيف", "cleaning-and-sterilization"), ("حشرات", "pest-control")],
+           ("تنظيف", "cleaning-and-sterilization"), ("حشرات", "pest-control"),
+           ("طاقة", "solar-energy")],
     "kw": [("تسرب", "water-leak-detection"), ("عزل", "roof-insulation"), ("تكييف", "ac-service"),
            ("مسابح", "pools"), ("حدائق", "landscaping"), ("صيانة", "general-maintenance"),
            ("تنظيف", "cleaning-sterilization"), ("حشرات", "pest-control"),
@@ -37,9 +40,17 @@ SERVICES = {
            ("مسابح", "swimming-pools"), ("حدائق", "landscaping"), ("صيانة", "general-maintenance"),
            ("تنظيف", "cleaning-sterilization"), ("حشرات", "pest-control"),
            ("سباكة", "plumbing"), ("صبغ", "painting"), ("كهرباء", "electrical-works")],
+    "eg": [("تسرب", "water-leak-detection"), ("عزل", "roof-insulation"), ("تكييف", "ac-electrical"),
+           ("مسابح", "gardens-pools"), ("حدائق", "gardens-pools"), ("تشطيب", "finishing-decor"),
+           ("أثاث", "furniture-moving"), ("سباكة", "plumbing-drain"), ("تنظيف", "cleaning-sterilization"),
+           ("حشرات", "pest-control")],
+    "bh": [("تسرب", "water-leak-detection"), ("عزل", "roof-insulation"), ("تكييف", "ac-electrical"),
+           ("حدائق", "gardens-pools"), ("مسابح", "gardens-pools"), ("صيانة", "general-maintenance"),
+           ("سباكة", "plumbing-drain"), ("تنظيف", "cleaning-sterilization"), ("حشرات", "pest-control"),
+           ("صبغ", "painting-decor")],
 }
 # explicit fallbacks for items without any service page (currently 404)
-FALLBACK = {"qa": {"طاقة": "contact-us"}}
+FALLBACK = {}
 
 
 def cli(cc, cmd):
