@@ -1,21 +1,23 @@
 # Lawyer SEO publisher (tanceq.com/lawyer)
 
-Read-only credentials are expected via Application Passwords.
+Credentials via Application Passwords. Always send UA `RuknConnect/1.0`. Backup remote options/theme before writes (`~/lawyer-backup/`).
 
 ## Scripts
 
-- `wp_rest.py` — REST helper with UA `RuknConnect/1.0` and backoff retries
-- `publish_seo_content.py` — creates/updates:
-  - 15 `services` CPT posts (Arabic + EN legal terms)
-  - supporting pages: FAQ, how-we-work, privacy-policy, legal-disclaimer
-  - 15 Arabic blog posts with internal links
-  - practice-areas directory section
+- `wp_rest.py` — REST helper with backoff retries
+- `publish_seo_content.py` — initial Arabic SEO services/pages/posts
+- `publish_i18n_cities.py` — Polylang AR/EN separation, city pages, homepage fill, menus
+- `verify_home_law_only.py` — smoke checks for law-only home
 
 ## Run
 
 ```bash
 cd tools/lawyer-seo
-python3 publish_seo_content.py
+python3 publish_i18n_cities.py
 ```
 
-Backups of remote options/theme edits from the adapt pass live under `~/lawyer-backup/`.
+## Notes
+
+- Polylang must translate `page`, `post`, and `services` (`polylang` option `post_types`).
+- Kayan’s built-in `^en/` rewrites conflict with Polylang; theme `kayan-i18n/setup.php` skips those rules when Polylang is active.
+- Polylang free keeps EN page slugs as `{slug}-2` when AR already owns `{slug}`; EN URLs look like `/lawyer/en/lawyer-dubai-2/`. `/lawyer/en/` still resolves to the EN front page.
