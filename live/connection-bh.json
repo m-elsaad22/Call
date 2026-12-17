@@ -1,0 +1,51 @@
+{
+  "connected_at": "2026-12-15T20:48:38Z",
+  "country": "bh",
+  "base": "https://www.rukn-eltatawer.com/bh",
+  "site": {
+    "name": "ركن التطور - البحرين",
+    "url": "https://www.rukn-eltatawer.com/bh",
+    "home": "https://www.rukn-eltatawer.com/bh",
+    "wp_json_ok": true,
+    "wp_json_status": 200,
+    "namespaces": [
+      "oembed/1.0",
+      "litespeed/v1",
+      "litespeed/v3",
+      "rankmath/v1",
+      "rankmath/v1/setupWizard",
+      "wpvibe/v1",
+      "pll/v1",
+      "kayan/v1",
+      "rankmath/v1/an",
+      "rankmath/v1/in",
+      "rankmath/v1/status",
+      "code-snippets/v1",
+      "wp/v2",
+      "wp-site-health/v1",
+      "wp-block-editor/v1",
+      "wp-abilities/v1"
+    ],
+    "has_wpvibe": true,
+    "has_kayan": true,
+    "has_code_snippets": true
+  },
+  "auth": {
+    "authenticated": true,
+    "users_me_status": 200,
+    "user_source": "WP_USER_BH",
+    "password_source": "WP_APP_PASS_BH",
+    "user": {
+      "authenticated": true,
+      "id": 3,
+      "slug": "melsaad",
+      "roles": null
+    }
+  },
+  "catalog": {
+    "posts_total": 1648,
+    "pages_total": 14,
+    "posts_status": 200,
+    "pages_status": 200
+  }
+}

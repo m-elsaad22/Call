@@ -1,0 +1,5 @@
+{
+ "path": "components/packs/kayan-i18n/setup.php",
+ "old": "\t\t$query->set( 'post_type', 'post' );\n\t\t$query->set( 'name', $name );\n\t}\n}\nadd_action( 'pre_get_posts', 'kayan_i18n_resolve_localized_request', 1 );",
+ "new": "\t\t$requested_type = $query->get( 'post_type' );\n\t\tif ( ! empty( $requested_type ) && 'post' !== $requested_type ) {\n\t\t\treturn;\n\t\t}\n\t\tforeach ( get_post_types( array( 'public' => true, '_builtin' => false ), 'objects' ) as $cpt ) {\n\t\t\tif ( ! empty( $cpt->query_var ) && '' !== (string) $query->get( $cpt->query_var ) ) {\n\t\t\t\treturn;\n\t\t\t}\n\t\t}\n\n\t\t$query->set( 'post_type', 'post' );\n\t\t$query->set( 'name', $name );\n\t}\n}\nadd_action( 'pre_get_posts', 'kayan_i18n_resolve_localized_request', 1 );"
+}
