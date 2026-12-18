@@ -133,14 +133,7 @@ final class Rukn_Oman_Frontend
             wp_safe_redirect(home_url('/'), 301);
             exit;
         }
-        if (class_exists('Rukn_Oman_SEO') && Rukn_Oman_SEO::is_english_request()) {
-            if (preg_match('#^/en/?$#', $path)) {
-                Rukn_Oman_SEO::render_english_home();
-            }
-            if (preg_match('#^/en/([a-z0-9\-]+)/?$#', $path, $m)) {
-                Rukn_Oman_SEO::render_english_post($m[1]);
-            }
-        }
+        // EN pages use normal WP template (avoid empty body from render_english_*).
         if (preg_match('#^/services/([a-z0-9\-]+)/?$#', $path, $m) && class_exists('Rukn_Oman_SEO')) {
             Rukn_Oman_SEO::render_service($m[1]);
         }

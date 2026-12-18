@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Rukn Oman SEO
  * Description: Titles, unique meta, XML sitemap, robots.txt, English /en/ routes, Oman schema, and hreflang for rukn-eltatawer.com/om.
- * Version: 2.0.7-header2
+ * Version: 2.0.7-header4
  * Author: Rukn Eltatawer
  * Text Domain: rukn-oman-seo
  */
@@ -178,16 +178,17 @@ final class Rukn_Oman_SEO
             $path = '/';
         }
 
+        if (preg_match('#^/en/?$#', $path)) {
+            wp_safe_redirect(home_url('/en-home/'), 301);
+            exit;
+        }
         if (preg_match('#^/robots\.txt/?$#', $path)) {
             self::send_robots();
         }
         if (preg_match('#^/(sitemap\.xml|sitemap_index\.xml|wp-sitemap\.xml|sitemap-posts\.xml|sitemap-core\.xml)/?$#', $path)) {
             self::send_sitemap();
         }
-        if (is_page('en-home') && !self::is_english_request()) {
-            wp_safe_redirect(home_url('/en/'), 301);
-            exit;
-        }
+        // keep en-home reachable
         if (preg_match('#^/services/?$#', $path) || is_post_type_archive('services')) {
             wp_safe_redirect(home_url('/our-services/'), 301);
             exit;
@@ -549,7 +550,14 @@ final class Rukn_Oman_SEO
 
     public static function is_english_request()
     {
-        return (bool) preg_match('#^/en(/|$)#', self::request_path());
+        $path = self::request_path();
+        if (preg_match('#^/en(/|$)#', $path) || preg_match('#^/en-home(/|$)#', $path)) {
+            return true;
+        }
+        if (is_page('en-home')) {
+            return true;
+        }
+        return (bool) get_query_var('rukn_en');
     }
 
     public static function seo_for_current()
@@ -670,7 +678,7 @@ final class Rukn_Oman_SEO
         if (!is_string($html) || $html === '') {
             return $html;
         }
-        $is_en = (isset($_SERVER['REQUEST_URI']) && preg_match('#/om/en(/|$)#', $_SERVER['REQUEST_URI']));
+        $is_en = self::is_english_request();
         $data = $is_en ? get_option('logo__data_en') : get_option('logo__data');
         if (!is_array($data) || empty($data)) {
             $data = get_option('logo__data');
