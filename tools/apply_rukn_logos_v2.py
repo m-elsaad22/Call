@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Replace Rukn header/footer logos and the footer credit image on every country install."""
+"""Replace Rukn logos on every country install.
+
+Header uses the blue Arabic and English marks. Footer uses the gold marks.
+"""
 from __future__ import annotations
 
 import base64
@@ -120,10 +123,10 @@ def apply_country(cc: str, header: str, footer: str) -> dict:
         (BACKUP / f"{cc}-{key}.json").write_text(cur.get("stdout", str(cur)) if isinstance(cur, dict) else str(cur))
 
     uploads = {
-        "header_ar": upload_media(cc, LOGOS / "rukn-header-ar-gold.webp", "ركن التطور"),
-        "header_en": upload_media(cc, LOGOS / "rukn-header-en-gold.webp", "Rukn Eltatawer"),
-        "footer_ar": upload_media(cc, LOGOS / "rukn-footer-ar-blue.webp", "ركن التطور"),
-        "footer_en": upload_media(cc, LOGOS / "rukn-footer-en-blue.webp", "Rukn Eltatawer"),
+        "header_ar": upload_media(cc, LOGOS / "rukn-header-ar-blue.webp", "ركن التطور"),
+        "header_en": upload_media(cc, LOGOS / "rukn-header-en-blue.webp", "Rukn Eltatawer"),
+        "footer_ar": upload_media(cc, LOGOS / "rukn-footer-ar-gold.webp", "ركن التطور"),
+        "footer_en": upload_media(cc, LOGOS / "rukn-footer-en-gold.webp", "Rukn Eltatawer"),
         "credit": upload_media(cc, LOGOS / "footer-credit-program-design.webp", "Programming & Design M ELSA3D"),
     }
     urls = {k: media_url(v) for k, v in uploads.items()}
