@@ -194,16 +194,17 @@
 				}
 				echo '<div class="fbottom">'.$copyrights.'</div>';
 			}
-			# شعار البرمجة والتصميم أسفل الحقوق — واتساب المطور
-			$rukn_credit_img = get_option( 'rukn_footer_credit_img' );
-			if ( ! empty( $rukn_credit_img ) ) {
-				echo '<div class="fcredit" style="text-align:center;padding:6px 12px 16px">';
-					echo '<a href="https://wa.me/201556644443" target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp">';
-						echo '<img src="'.esc_url( $rukn_credit_img ).'" alt="Programming &amp; Design M ELSA3D" width="140" height="45" loading="lazy" decoding="async" style="display:inline-block;width:min(140px,39vw);height:auto" />';
-					echo '</a>';
-				echo '</div>';
-			}
 		echo '</div>';
+
+		# شعار البرمجة والتصميم أسفل الحقوق — عرضه 75% من عرض الفوتر
+		$rukn_credit_img = get_option( 'rukn_footer_credit_img' );
+		if ( ! empty( $rukn_credit_img ) ) {
+			echo '<div class="fcredit" style="width:75%;margin:10px auto 18px;text-align:center">';
+				echo '<a href="https://wa.me/201556644443" target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp" style="display:block">';
+					echo '<img src="'.esc_url( $rukn_credit_img ).'" alt="Programming &amp; Design M ELSA3D" width="1200" height="183" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" />';
+				echo '</a>';
+			echo '</div>';
+		}
 
 	echo '</footer>';
 
