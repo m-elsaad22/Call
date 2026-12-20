@@ -710,11 +710,54 @@ final class Rukn_Oman_SEO
         $css = '<style id="rukn-om-header-logo-fix">'
             . 'header#hdr{position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important;min-height:108px!important;height:auto!important;display:flex!important;align-items:center!important;z-index:1000!important}'
             . 'header#hdr .wrap.nav{display:flex!important;align-items:center!important;justify-content:flex-end!important;width:100%!important;min-height:108px!important;position:relative!important}'
-            . 'header#hdr .wrap.nav>a.logo{position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;z-index:5!important;max-width:min(72vw,680px)!important}'
-            . 'header#hdr a.logo .kayan-logo-img,header#hdr a.logo>img{display:block!important;height:96px!important;width:auto!important;max-width:100%!important;object-fit:contain!important}'
+            . 'header#hdr .wrap.nav>a.logo.has-logo-image{position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;z-index:5!important;max-width:min(46vw,440px)!important}'
+            . 'header#hdr a.logo.has-logo-image img,header#hdr a.logo.has-logo-image .kayan-logo-img{display:block!important;height:auto!important;max-height:68px!important;width:auto!important;max-width:100%!important;object-fit:contain!important}'
             . 'header#hdr a.logo.has-logo-image .mark{display:none!important}'
+            . '@media(max-width:900px){header#hdr .wrap.nav>a.logo.has-logo-image{max-width:min(62vw,280px)!important}header#hdr a.logo.has-logo-image img,header#hdr a.logo.has-logo-image .kayan-logo-img{max-height:52px!important}}'
             . '</style>';
         if (strpos($html, 'rukn-om-header-logo-fix') === false) {
+            $html = preg_replace('/<\/head>/i', $css . '</head>', $html, 1);
+        }
+        return $html;
+    }
+
+
+    public static function restore_footer_brand($html)
+    {
+        if (!is_string($html) || $html === '') {
+            return $html;
+        }
+        $is_en = self::is_english_request();
+        $data = $is_en ? get_option('footer__logo_en') : get_option('footer__logo');
+        if (!is_array($data) || empty($data)) {
+            $data = $is_en ? get_option('logo__data_en') : get_option('logo__data');
+        }
+        $url = '';
+        $alt = $is_en ? 'Rukn Eltatawer' : 'ركن التطور';
+        if (is_array($data) && isset($data['Image']) && is_array($data['Image'])) {
+            if (!empty($data['Image']['image_logo']) && is_string($data['Image']['image_logo'])) {
+                $url = $data['Image']['image_logo'];
+            }
+            if (!empty($data['Image']['header__alt'])) {
+                $alt = $data['Image']['header__alt'];
+            }
+        }
+        if ($url !== '') {
+            $flogo = '<a href="' . esc_url(home_url('/')) . '" class="flogo has-logo-image" title="' . esc_attr($alt) . '">'
+                . '<img class="YourColor--Theme--image kayan-logo-img skip-lazy" src="' . esc_url($url) . '" alt="' . esc_attr($alt) . '" loading="lazy" decoding="async" />'
+                . '</a>';
+            $html = preg_replace('/<a\b[^>]*class="flogo[^"]*"[^>]*>.*?<\/a>/s', $flogo, $html, 1);
+        }
+        $credit = get_option('rukn_footer_credit_img');
+        if (is_string($credit) && $credit !== '' && strpos($html, 'class="fcredit"') !== false) {
+            $block = '<div class="fcredit" style="width:75%;margin:10px auto 18px;text-align:center">'
+                . '<a href="https://wa.me/201556644443" target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp" style="display:block">'
+                . '<img src="' . esc_url($credit) . '" alt="Programming &amp; Design M ELSA3D" width="1200" height="183" loading="lazy" decoding="async" style="display:block;width:100%;height:auto" />'
+                . '</a></div>';
+            $html = preg_replace('/<div class="fcredit"[\s\S]*?<\/div>/', $block, $html, 1);
+        }
+        $css = '<style id="rukn-om-footer-logo-fix">footer a.flogo.has-logo-image img,footer a.flogo img.kayan-logo-img{max-height:72px!important;max-width:min(100%,340px)!important;width:auto!important;height:auto!important}</style>';
+        if (strpos($html, 'rukn-om-footer-logo-fix') === false) {
             $html = preg_replace('/<\/head>/i', $css . '</head>', $html, 1);
         }
         return $html;
@@ -807,6 +850,7 @@ final class Rukn_Oman_SEO
         }
         // v2.0.7-header1: restore image logo if rewrite still injects text mark (OPcache safety).
         $html = self::restore_header_logo($html);
+        $html = self::restore_footer_brand($html);
         $html = str_replace(',}</script>', '}</script>', $html);
         return $html;
     }
