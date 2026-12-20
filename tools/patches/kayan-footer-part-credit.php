@@ -199,7 +199,7 @@
 			if ( ! empty( $rukn_credit_img ) ) {
 				echo '<div class="fcredit" style="text-align:center;padding:6px 12px 16px">';
 					echo '<a href="https://wa.me/201556644443" target="_blank" rel="nofollow noopener noreferrer" aria-label="WhatsApp">';
-						echo '<img src="'.esc_url( $rukn_credit_img ).'" alt="Programming &amp; Design M ELSA3D" width="280" height="90" loading="lazy" decoding="async" style="display:inline-block;width:min(280px,78vw);height:auto" />';
+						echo '<img src="'.esc_url( $rukn_credit_img ).'" alt="Programming &amp; Design M ELSA3D" width="140" height="45" loading="lazy" decoding="async" style="display:inline-block;width:min(140px,39vw);height:auto" />';
 					echo '</a>';
 				echo '</div>';
 			}
