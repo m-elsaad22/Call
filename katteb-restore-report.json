@@ -1,0 +1,1092 @@
+{
+  "task": "Restore original Katteb (2025-10-14) article bodies onto matching live posts",
+  "source_zips": [
+    "Katteb-2025-10-14_01_11_AM.zip",
+    "Katteb-2025-10-14_01_30_AM.zip",
+    "Katteb-2025-10-14_02_02_AM.zip",
+    "21_AM.zip"
+  ],
+  "docx_files": 93,
+  "matched": 93,
+  "updated": 93,
+  "failed": [],
+  "unmatched_files": [],
+  "kept": "Rank Math, Call/WhatsApp meta, and existing [post_*] shortcodes were not overwritten except post_content",
+  "posts": [
+    {
+      "id": 6943,
+      "slug": "ozone-disinfection-al-ain",
+      "title": "شركة التعقيم بالأوزون في العين",
+      "file": "1 - شركة-التعقيم-بالأوزون-في-العين2025-10-13 21:11:06.docx",
+      "old_len": 5799,
+      "new_len": 15914,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6914,
+      "slug": "flea-control-al-ain",
+      "title": "شركة مكافحة البراغيث في العين",
+      "file": "10 - شركة-مكافحة-البراغيث-في-العين2025-10-13 21:11:15.docx",
+      "old_len": 12406,
+      "new_len": 11859,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6911,
+      "slug": "scorpion-control-al-ain",
+      "title": "شركة مكافحة العقارب في العين",
+      "file": "11 - شركة-مكافحة-العقارب-في-العين2025-10-13 21:11:16.docx",
+      "old_len": 12843,
+      "new_len": 11899,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6907,
+      "slug": "snake-control-al-ain",
+      "title": "شركة مكافحة الأفاعي في العين",
+      "file": "12 - شركة-مكافحة-الأفاعي-في-العين2025-10-13 21:11:17.docx",
+      "old_len": 11299,
+      "new_len": 10783,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6901,
+      "slug": "rodent-control-al-ain",
+      "title": "شركة مكافحة الفئران والقوارض في العين",
+      "file": "13 - شركة-مكافحة-الفئران-والقوارض-في-العين2025-10-13 21:11:18.docx",
+      "old_len": 12451,
+      "new_len": 12315,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6899,
+      "slug": "bed-bug-control-al-ain",
+      "title": "شركة مكافحة بق الفراش في العين",
+      "file": "14 - شركة-مكافحة-بق-الفراش-في-العين2025-10-13 21:11:19.docx",
+      "old_len": 11300,
+      "new_len": 10740,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6896,
+      "slug": "cockroach-control-al-ain",
+      "title": "شركة مكافحة الصراصير في العين",
+      "file": "15 - شركة-مكافحة-الصراصير-في-العين2025-10-13 21:11:20.docx",
+      "old_len": 12249,
+      "new_len": 11681,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6893,
+      "slug": "ant-control-al-ain",
+      "title": "شركة مكافحة النمل الأسود والأحمر في العين",
+      "file": "16 - شركة-مكافحة-النمل-الأسود-والأحمر-في-ال2025-10-13 21:11:21.docx",
+      "old_len": 13283,
+      "new_len": 11447,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6890,
+      "slug": "termite-control-al-ain",
+      "title": "شركة مكافحة النمل الأبيض (الرمة) في العين",
+      "file": "17 - شركة-مكافحة-النمل-الأبيض-الرمة-في-العي2025-10-13 21:11:22.docx",
+      "old_len": 10627,
+      "new_len": 10163,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6884,
+      "slug": "flying-pest-control-al-ain",
+      "title": "شركة مكافحة الحشرات الطائرة في العين",
+      "file": "18 - شركة-مكافحة-الحشرات-الطائرة-في-العين2025-10-13 21:11:23.docx",
+      "old_len": 12428,
+      "new_len": 11517,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6881,
+      "slug": "crawling-pest-control-al-ain",
+      "title": "شركة مكافحة الحشرات الزاحفة في العين",
+      "file": "19 - شركة-مكافحة-الحشرات-الزاحفة-في-العين2025-10-13 21:11:24.docx",
+      "old_len": 13400,
+      "new_len": 12799,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6941,
+      "slug": "chlorine-disinfection-al-ain",
+      "title": "شركة التعقيم بالكلور في العين",
+      "file": "2 - شركة-التعقيم-بالكلور-في-العين2025-10-13 21:11:07.docx",
+      "old_len": 12699,
+      "new_len": 11927,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6467,
+      "slug": "flying-pest-control-abu-dhabi",
+      "title": "شركة مكافحة الحشرات الطائرة في أبوظبي",
+      "file": "20 - شركة-مكافحة-الحشرات-الطائرة-في-أبو-ظبي2025-10-13 21:11:25.docx",
+      "old_len": 11778,
+      "new_len": 11458,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6463,
+      "slug": "crawling-pest-control-abu-dhabi",
+      "title": "شركة مكافحة الحشرات الزاحفة في أبوظبي",
+      "file": "21 - شركة-مكافحة-الحشرات-الزاحفة-في-أبو-ظبي2025-10-13 21:11:26.docx",
+      "old_len": 11906,
+      "new_len": 11559,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6935,
+      "slug": "steam-disinfection-al-ain",
+      "title": "شركة التعقيم بالبخار في العين",
+      "file": "3 - شركة-التعقيم-بالبخار-في-العين2025-10-13 21:11:08.docx",
+      "old_len": 12597,
+      "new_len": 11747,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6932,
+      "slug": "bird-sound-device-al-ain",
+      "title": "شركة تركيب أجهزة صوتية لطرد الطيور في العين",
+      "file": "4 - شركة-تركيب-أجهزة-صوتية-لطرد-الطيور-في-ا2025-10-13 21:11:09.docx",
+      "old_len": 12283,
+      "new_len": 11420,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6929,
+      "slug": "pigeon-spikes-installation-al-ain",
+      "title": "شركة تركيب مسامير طاردة للحمام في العين",
+      "file": "5 - شركة-تركيب-مسامير-طاردة-للحمام-في-العي2025-10-13 21:11:10.docx",
+      "old_len": 12774,
+      "new_len": 12239,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6927,
+      "slug": "pigeon-net-installation-al-ain",
+      "title": "شركة تركيب شبك طارد للحمام في العين",
+      "file": "6 - شركة-تركيب-شبك-طارد-للحمام-في-العين2025-10-13 21:11:11.docx",
+      "old_len": 11601,
+      "new_len": 10875,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6925,
+      "slug": "mosquito-fly-control-al-ain",
+      "title": "شركة مكافحة البعوض والذباب في العين",
+      "file": "7 - شركة-مكافحة-البعوض-والذباب-في-العين2025-10-13 21:11:12.docx",
+      "old_len": 11906,
+      "new_len": 10980,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6918,
+      "slug": "bird-control-al-ain",
+      "title": "شركة مكافحة الطيور في العين",
+      "file": "8 - شركة-مكافحة-الطيور-في-العين2025-10-13 21:11:13.docx",
+      "old_len": 12341,
+      "new_len": 11830,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6916,
+      "slug": "lizard-control-al-ain",
+      "title": "شركة مكافحة الوزغ (البرص) في العين",
+      "file": "9 - شركة-مكافحة-الوزغ-البرص-في-العين2025-10-13 21:11:14.docx",
+      "old_len": 11949,
+      "new_len": 11415,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6533,
+      "slug": "kitchen-hood-installation-dubai",
+      "title": "شركة تركيب وصيانة شفاطات مطابخ في دبي",
+      "file": "1 - شركة-تركيب-وصيانة-شفاطات-مطابخ-في-دبي2025-10-13 21:29:54.docx",
+      "old_len": 13131,
+      "new_len": 11773,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6476,
+      "slug": "cctv-maintenance-dubai",
+      "title": "شركة صيانة كاميرات مراقبة في دبي",
+      "file": "10 - شركة-صيانة-كاميرات-مراقبة-في-دبي2025-10-13 21:30:03.docx",
+      "old_len": 13815,
+      "new_len": 12138,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6472,
+      "slug": "elevator-maintenance-dubai",
+      "title": "شركة صيانة مصاعد في دبي",
+      "file": "11 - شركة-صيانة-مصاعد-في-دبي2025-10-13 21:30:04.docx",
+      "old_len": 12291,
+      "new_len": 11575,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6382,
+      "slug": "split-ac-maintenance-abu-dhabi",
+      "title": "شركة صيانة مكيفات سبليت في أبوظبي",
+      "file": "12 - شركة-صيانة-مكيفات-سبليت-في-أبوظبي2025-10-13 21:30:05.docx",
+      "old_len": 11222,
+      "new_len": 10739,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6374,
+      "slug": "central-ac-maintenance-abu-dhabi",
+      "title": "شركة صيانة تكييف مركزي في أبوظبي",
+      "file": "13 - شركة-صيانة-تكييف-مركزي-في-أبو-ظبي2025-10-13 21:30:06.docx",
+      "old_len": 11458,
+      "new_len": 10762,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6373,
+      "slug": "plumbing-maintenance-abu-dhabi",
+      "title": "شركة صيانة سباكة في أبوظبي",
+      "file": "14 - شركة-صيانة-سباكة-في-أبو-ظبي2025-10-13 21:30:07.docx",
+      "old_len": 13969,
+      "new_len": 13633,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6372,
+      "slug": "electrical-maintenance-abu-dhabi",
+      "title": "شركة صيانة كهرباء في أبوظبي",
+      "file": "15 - شركة-صيانة-كهرباء-في-أبو-ظبي2025-10-13 21:30:08.docx",
+      "old_len": 12248,
+      "new_len": 11944,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6370,
+      "slug": "building-maintenance-abu-dhabi",
+      "title": "شركة صيانة مباني في أبوظبي",
+      "file": "16 - شركة-صيانة-مباني-في-أبو-ظبي2025-10-13 21:30:09.docx",
+      "old_len": 12909,
+      "new_len": 12284,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 951,
+      "slug": "general-maintenance-company-abu-dhabi",
+      "title": "شركة صيانة عامة أبوظبي",
+      "file": "17 - شركة-صيانة-عامة-في-أبوظبي2025-10-13 21:30:10.docx",
+      "old_len": 7910,
+      "new_len": 11702,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6600,
+      "slug": "kitchen-renovation-abu-dhabi",
+      "title": "شركة ترميم مطابخ في أبوظبي",
+      "file": "18 - شركة-ترميم-مطابخ-في-أبوظبي2025-10-13 21:30:11.docx",
+      "old_len": 11662,
+      "new_len": 11124,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6603,
+      "slug": "building-renovation-abu-dhabi",
+      "title": "شركة ترميم وصيانة مباني في أبوظبي",
+      "file": "19 - شركة-ترميم-وصيانة-مباني-في-أبوظبي2025-10-13 21:30:12.docx",
+      "old_len": 13294,
+      "new_len": 11829,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6530,
+      "slug": "vacuum-cleaner-repair-dubai",
+      "title": "شركة صيانة مكانس كهربائية في دبي",
+      "file": "2 - شركة-صيانة-مكانس-كهربائية-في-دبي2025-10-13 21:29:55.docx",
+      "old_len": 11580,
+      "new_len": 10825,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6596,
+      "slug": "bathroom-renovation-abu-dhabi",
+      "title": "شركة ترميم حمامات في أبوظبي",
+      "file": "20 - شركة-ترميم-حمامات-في-أبوظبي2025-10-13 21:30:13.docx",
+      "old_len": 12038,
+      "new_len": 11702,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 58,
+      "slug": "a-contracting-company-in-abu-dhabi",
+      "title": "شركة مقاولات في أبوظبي",
+      "file": "22 - شركة-مقاولات-في-أبوظبي2025-10-13 21:30:16.docx",
+      "old_len": 57215,
+      "new_len": 47336,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6522,
+      "slug": "water-cooler-repair-dubai",
+      "title": "شركة صيانة مبردات مياه في دبي",
+      "file": "3 - شركة-صيانة-مبردات-مياه-في-دبي2025-10-13 21:29:56.docx",
+      "old_len": 11578,
+      "new_len": 10948,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6518,
+      "slug": "water-heater-repair-dubai",
+      "title": "شركة صيانة سخانات في دبي",
+      "file": "4 - شركة-صيانة-سخانات-في-دبي2025-10-13 21:29:57.docx",
+      "old_len": 11710,
+      "new_len": 11029,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6514,
+      "slug": "microwave-repair-dubai",
+      "title": "شركة صيانة ميكروويف في دبي",
+      "file": "5 - شركة-صيانة-ميكروويف-في-دبي2025-10-13 21:29:58.docx",
+      "old_len": 11554,
+      "new_len": 10844,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6510,
+      "slug": "dryer-repair-dubai",
+      "title": "شركة صيانة نشافات في دبي",
+      "file": "6 - شركة-صيانة-نشافات-في-دبي2025-10-13 21:29:59.docx",
+      "old_len": 12429,
+      "new_len": 11646,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6506,
+      "slug": "washing-machine-repair-dubai",
+      "title": "شركة صيانة غسالات في دبي",
+      "file": "7 - شركة-صيانة-غسالات-في-دبي2025-10-13 21:30:00.docx",
+      "old_len": 11743,
+      "new_len": 11008,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6497,
+      "slug": "appliance-repair-dubai",
+      "title": "شركة صيانة الأجهزة الكهربائية في دبي",
+      "file": "8 - شركة-صيانة-الأجهزة-الكهربائية-في-دبي2025-10-13 21:30:01.docx",
+      "old_len": 12393,
+      "new_len": 11582,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6493,
+      "slug": "cooker-repair-dubai",
+      "title": "شركة صيانة بوتاجازات في دبي",
+      "file": "9 - شركة-صيانة-بوتاجازات-في-دبي2025-10-13 21:30:02.docx",
+      "old_len": 12164,
+      "new_len": 11427,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6501,
+      "slug": "refrigerator-repair-dubai",
+      "title": "شركة صيانة تلاجات في دبي",
+      "file": "1 - شركة-صيانة-تلاجات-في-دبي2025-10-13 22:02:21.docx",
+      "old_len": 12110,
+      "new_len": 11338,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 761,
+      "slug": "general-maintenance-company-in-dubai",
+      "title": "شركة صيانة عامة دبي",
+      "file": "10 - شركة-صيانة-عامة-في-دبي2025-10-13 22:02:30.docx",
+      "old_len": 7153,
+      "new_len": 11186,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6448,
+      "slug": "air-purification-system-abu-dhabi",
+      "title": "شركة تركيب وصيانة أنظمة تنقية الهواء في أبوظبي",
+      "file": "11 - شركة-تركيب-وصيانة-أنظمة-تنقية-الهواء-ف2025-10-13 22:02:31.docx",
+      "old_len": 12147,
+      "new_len": 11481,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6444,
+      "slug": "water-tank-cooling-abu-dhabi",
+      "title": "شركة تركيب وصيانة أجهزة تبريد مياه الخزانات في أبوظبي",
+      "file": "12 - شركة-تركيب-وصيانة-أجهزة-تبريد-مياه-الخ2025-10-13 22:02:32.docx",
+      "old_len": 11533,
+      "new_len": 10847,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6440,
+      "slug": "water-filter-installation-abu-dhabi",
+      "title": "شركة تركيب وصيانة فلاتر مياه في أبوظبي",
+      "file": "13 - شركة-تركيب-وصيانة-فلاتر-مياه-في-أبوظبي2025-10-13 22:02:33.docx",
+      "old_len": 11847,
+      "new_len": 10782,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6436,
+      "slug": "water-desalination-plant-abu-dhabi",
+      "title": "شركة تركيب وصيانة محطات تحلية المياه في أبوظبي",
+      "file": "14 - شركة-تركيب-وصيانة-محطات-تحلية-المياه-ف2025-10-13 22:02:34.docx",
+      "old_len": 11547,
+      "new_len": 10959,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6432,
+      "slug": "water-pump-installation-abu-dhabi",
+      "title": "شركة تركيب وصيانة مضخات مياه وصرف صحي في أبوظبي",
+      "file": "15 - شركة-تركيب-وصيانة-مضخات-مياه-وصرف-صحي-ف2025-10-13 22:02:35.docx",
+      "old_len": 13008,
+      "new_len": 12328,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6430,
+      "slug": "kitchen-hood-installation-abu-dhabi",
+      "title": "شركة تركيب وصيانة شفاطات مطابخ في أبوظبي",
+      "file": "16 - شركة-تركيب-وصيانة-شفاطات-مطابخ-في-أبوظ2025-10-13 22:02:36.docx",
+      "old_len": 11703,
+      "new_len": 10996,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6423,
+      "slug": "vacuum-cleaner-repair-abu-dhabi",
+      "title": "شركة صيانة مكانس كهربائية في أبوظبي",
+      "file": "17 - شركة-صيانة-مكانس-كهربائية-في-أبو-ظبي2025-10-13 22:02:37.docx",
+      "old_len": 11624,
+      "new_len": 10999,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6419,
+      "slug": "water-cooler-repair-abu-dhabi",
+      "title": "شركة صيانة مبردات مياه في أبوظبي",
+      "file": "18 - شركة-صيانة-مبردات-مياه-في-أبو-ظبي2025-10-13 22:02:38.docx",
+      "old_len": 11861,
+      "new_len": 11056,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6415,
+      "slug": "water-heater-repair-abu-dhabi",
+      "title": "شركة صيانة سخانات في أبوظبي",
+      "file": "19 - شركة-صيانة-سخانات-في-أبو-ظبي2025-10-13 22:02:39.docx",
+      "old_len": 11569,
+      "new_len": 10923,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6488,
+      "slug": "oven-repair-dubai",
+      "title": "شركة صيانة أفران في دبي",
+      "file": "2 - شركة-صيانة-أفران-في-دبي2025-10-13 22:02:22.docx",
+      "old_len": 11626,
+      "new_len": 10908,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6412,
+      "slug": "microwave-repair-abu-dhabi",
+      "title": "شركة صيانة ميكروويف في أبوظبي",
+      "file": "20 - شركة-صيانة-ميكروويف-في-أبو-ظبي2025-10-13 22:02:40.docx",
+      "old_len": 12720,
+      "new_len": 12004,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6410,
+      "slug": "dryer-repair-abu-dhabi",
+      "title": "شركة صيانة نشافات في أبوظبي",
+      "file": "21 - شركة-صيانة-نشافات-في-أبو-ظبي2025-10-13 22:02:41.docx",
+      "old_len": 13063,
+      "new_len": 12376,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6405,
+      "slug": "washing-machine-repair-abu-dhabi",
+      "title": "شركة صيانة غسالات في أبوظبي",
+      "file": "22 - شركة-صيانة-غسالات-في-أبو-ظبي2025-10-13 22:02:42.docx",
+      "old_len": 11977,
+      "new_len": 11168,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6402,
+      "slug": "refrigerator-repair-abu-dhabi",
+      "title": "شركة صيانة ثلاجات في أبوظبي",
+      "file": "23 - شركة-صيانة-ثلاجات-في-أبو-ظبي2025-10-13 22:02:43.docx",
+      "old_len": 14083,
+      "new_len": 13043,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6400,
+      "slug": "appliance-repair-abu-dhabi",
+      "title": "شركة صيانة الأجهزة الكهربائية في أبوظبي",
+      "file": "24 - شركة-صيانة-الأجهزة-الكهربائية-في-أبو-ظ2025-10-13 22:02:44.docx",
+      "old_len": 12980,
+      "new_len": 12089,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6398,
+      "slug": "cooker-repair-abu-dhabi",
+      "title": "شركة صيانة بوتاجازات في أبوظبي",
+      "file": "25 - شركة-صيانة-بوتاجازات-في-أبو-ظبي2025-10-13 22:02:45.docx",
+      "old_len": 11622,
+      "new_len": 10868,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6396,
+      "slug": "oven-repair-abu-dhabi",
+      "title": "شركة صيانة أفران في أبوظبي",
+      "file": "26 - شركة-صيانة-أفران-في-أبو-ظبي2025-10-13 22:02:46.docx",
+      "old_len": 11925,
+      "new_len": 10896,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6390,
+      "slug": "automatic-door-maintenance-abu-dhabi",
+      "title": "شركة صيانة أبواب أوتوماتيكية في أبوظبي",
+      "file": "27 - شركة-صيانة-أبواب-أوتوماتيكية-في-أبو-ظب2025-10-13 22:02:47.docx",
+      "old_len": 11582,
+      "new_len": 10934,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6388,
+      "slug": "cctv-maintenance-abu-dhabi",
+      "title": "شركة صيانة كاميرات مراقبة في أبوظبي",
+      "file": "28 - شركة-صيانة-كاميرات-مراقبة-في-أبو-ظبي2025-10-13 22:02:48.docx",
+      "old_len": 13363,
+      "new_len": 12581,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6386,
+      "slug": "elevator-maintenance-abu-dhabi",
+      "title": "شركة صيانة مصاعد في أبوظبي",
+      "file": "29 - شركة-صيانة-مصاعد-في-أبو-ظبي2025-10-13 22:02:49.docx",
+      "old_len": 12960,
+      "new_len": 12133,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6484,
+      "slug": "automatic-door-maintenance-dubai",
+      "title": "شركة صيانة أبواب أوتوماتيكية في دبي",
+      "file": "3 - شركة-صيانة-أبواب-أوتوماتيكية-في-دبي2025-10-13 22:02:23.docx",
+      "old_len": 11900,
+      "new_len": 11239,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6384,
+      "slug": "pool-maintenance-abu-dhabi",
+      "title": "شركة صيانة مسابح في أبوظبي",
+      "file": "30 - شركة-صيانة-مسابح-في-أبوظبي2025-10-13 22:02:50.docx",
+      "old_len": 8616,
+      "new_len": 11208,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6469,
+      "slug": "pool-maintenance-dubai",
+      "title": "شركة صيانة مسابح في دبي",
+      "file": "4 - شركة-صيانة-مسابح-في-دبي2025-10-13 22:02:24.docx",
+      "old_len": 8575,
+      "new_len": 11724,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6466,
+      "slug": "split-ac-maintenance-dubai",
+      "title": "شركة صيانة مكيفات سبليت في دبي",
+      "file": "5 - شركة-صيانة-مكيفات-سبليت-في-دبي2025-10-13 22:02:25.docx",
+      "old_len": 13191,
+      "new_len": 12147,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6462,
+      "slug": "central-ac-maintenance-dubai",
+      "title": "شركة صيانة تكييف مركزي في دبي",
+      "file": "6 - شركة-صيانة-تكييف-مركزي-في-دبي2025-10-13 22:02:26.docx",
+      "old_len": 14806,
+      "new_len": 13961,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6456,
+      "slug": "plumbing-maintenance-dubai",
+      "title": "شركة صيانة سباكة في دبي",
+      "file": "7 - شركة-صيانة-سباكة-في-دبي2025-10-13 22:02:27.docx",
+      "old_len": 11469,
+      "new_len": 11210,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6454,
+      "slug": "electrical-maintenance-dubai",
+      "title": "شركة صيانة كهرباء في دبي",
+      "file": "8 - شركة-صيانة-كهرباء-في-دبي2025-10-13 22:02:28.docx",
+      "old_len": 12142,
+      "new_len": 11991,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6452,
+      "slug": "building-maintenance-dubai",
+      "title": "شركة صيانة مباني في دبي",
+      "file": "9 - شركة-صيانة-مباني-في-دبي2025-10-13 22:02:29.docx",
+      "old_len": 12375,
+      "new_len": 12176,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6337,
+      "slug": "tank-insulation-abu-dhabi",
+      "title": "شركة عزل خزانات في أبوظبي",
+      "file": "10 - شركة-عزل-خزانات-في-أبو-ظبي2025-10-13 21:20:45.docx",
+      "old_len": 11330,
+      "new_len": 10921,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6335,
+      "slug": "ac-leak-detection-abu-dhabi",
+      "title": "شركة كشف تسربات التكييف في أبوظبي",
+      "file": "11 - شركة-كشف-تسربات-التكييف-في-أبو-ظبي2025-10-13 21:20:46.docx",
+      "old_len": 12491,
+      "new_len": 11748,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6333,
+      "slug": "gas-leak-detection-abu-dhabi",
+      "title": "شركة كشف تسربات الغاز في أبوظبي",
+      "file": "12 - شركة-كشف-تسربات-الغاز-في-أبو-ظبي2025-10-13 21:20:47.docx",
+      "old_len": 12012,
+      "new_len": 11617,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6602,
+      "slug": "appliance-repair-sharjah",
+      "title": "شركة صيانة الأجهزة الكهربائية في الشارقة",
+      "file": "13 - شركة-صيانة-الأجهزة-الكهربائية-في-الشا2025-10-13 21:20:48.docx",
+      "old_len": 10751,
+      "new_len": 10039,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6594,
+      "slug": "oven-repair-sharjah",
+      "title": "شركة صيانة أفران في الشارقة",
+      "file": "14 - شركة-صيانة-أفران-في-الشارقة2025-10-13 21:20:49.docx",
+      "old_len": 10210,
+      "new_len": 9537,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6591,
+      "slug": "automatic-door-maintenance-sharjah",
+      "title": "شركة صيانة أبواب أوتوماتيكية في الشارقة",
+      "file": "15 - شركة-صيانة-أبواب-أوتوماتيكية-في-الشار2025-10-13 21:20:50.docx",
+      "old_len": 9706,
+      "new_len": 9022,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6589,
+      "slug": "cctv-maintenance-sharjah",
+      "title": "شركة صيانة كاميرات مراقبة في الشارقة",
+      "file": "16 - شركة-صيانة-كاميرات-مراقبة-في-الشارقة2025-10-13 21:20:51.docx",
+      "old_len": 10079,
+      "new_len": 9413,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6584,
+      "slug": "elevator-maintenance-sharjah",
+      "title": "شركة صيانة مصاعد في الشارقة",
+      "file": "17 - شركة-صيانة-مصاعد-في-الشارقة2025-10-13 21:20:52.docx",
+      "old_len": 10576,
+      "new_len": 9938,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6580,
+      "slug": "pool-maintenance-sharjah",
+      "title": "شركة صيانة مسابح في الشارقة",
+      "file": "18 - شركة-صيانة-مسابح-في-الشارقة2025-10-13 21:20:53.docx",
+      "old_len": 8592,
+      "new_len": 9636,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6576,
+      "slug": "split-ac-maintenance-sharjah",
+      "title": "شركة صيانة مكيفات سبليت في الشارقة",
+      "file": "19 - شركة-صيانة-مكيفات-سبليت-في-الشارقة2025-10-13 21:20:54.docx",
+      "old_len": 11426,
+      "new_len": 10412,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6570,
+      "slug": "plumbing-maintenance-sharjah",
+      "title": "شركة صيانة سباكة في الشارقة",
+      "file": "20 - شركة-صيانة-سباكة-في-الشارقة2025-10-13 21:20:55.docx",
+      "old_len": 9607,
+      "new_len": 9453,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6561,
+      "slug": "electrical-maintenance-sharjah",
+      "title": "شركة صيانة كهرباء في الشارقة",
+      "file": "21 - شركة-صيانة-كهرباء-في-الشارقة2025-10-13 21:20:56.docx",
+      "old_len": 10946,
+      "new_len": 10252,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6553,
+      "slug": "air-purification-system-dubai",
+      "title": "شركة تركيب وصيانة أجهزة تنقية الهواء في دبي",
+      "file": "22 - شركة-تركيب-وصيانة-أجهزة-تنقية-الهواء-ف2025-10-13 21:20:57.docx",
+      "old_len": 12551,
+      "new_len": 11122,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6549,
+      "slug": "water-tank-cooling-dubai",
+      "title": "شركة تركيب وصيانة أجهزة تبريد مياه الخزانات في دبي",
+      "file": "23 - شركة-تركيب-وصيانة-أجهزة-تبريد-مياه-الخ2025-10-13 21:20:58.docx",
+      "old_len": 12245,
+      "new_len": 11589,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6543,
+      "slug": "water-filter-installation-dubai",
+      "title": "شركة تركيب وصيانة فلاتر مياه في دبي",
+      "file": "24 - شركة-تركيب-وصيانة-فلاتر-مياه-في-دبي2025-10-13 21:20:59.docx",
+      "old_len": 12435,
+      "new_len": 11289,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6539,
+      "slug": "water-desalination-plant-dubai",
+      "title": "شركة تركيب وصيانة محطات تحلية المياه في دبي",
+      "file": "25 - شركة-تركيب-وصيانة-محطات-تحلية-المياه-ف2025-10-13 21:21:00.docx",
+      "old_len": 12833,
+      "new_len": 12362,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6536,
+      "slug": "water-pump-installation-dubai",
+      "title": "شركة تركيب وصيانة مضخات المياه في دبي",
+      "file": "26 - شركة-تركيب-وصيانة-مضخات-المياه-في-دبي2025-10-13 21:21:01.docx",
+      "old_len": 14022,
+      "new_len": 13276,
+      "shortcodes": [
+        "[post_features]",
+        "[post_steps]",
+        "[post_prices]",
+        "[post_services]",
+        "[post_call]"
+      ],
+      "ok": true
+    },
+    {
+      "id": 6351,
+      "slug": "gas-leak-detection-dubai",
+      "title": "شركة كشف تسربات الغاز في دبي",
+      "file": "7 - شركة-كشف-تسربات-الغاز-في-دبي2025-10-13 21:20:42.docx",
+      "old_len": 12983,
+      "new_len": 12531,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6339,
+      "slug": "kitchen-insulation-abu-dhabi",
+      "title": "شركة عزل مطابخ في أبوظبي",
+      "file": "8 - شركة-عزل-مطابخ-في-أبو-ظبي2025-10-13 21:20:43.docx",
+      "old_len": 11312,
+      "new_len": 11003,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 6338,
+      "slug": "bathroom-insulation-abu-dhabi",
+      "title": "شركة عزل حمامات في أبوظبي",
+      "file": "9 - شركة-عزل-حمامات-في-أبو-ظبي2025-10-13 21:20:44.docx",
+      "old_len": 6503,
+      "new_len": 6303,
+      "shortcodes": [],
+      "ok": true
+    },
+    {
+      "id": 3140,
+      "slug": "commercial-washer-dryer-repair-dubai",
+      "title": "صيانة غسالات ونشافات تجارية في دبي",
+      "file": "21 - شركة-صيانة-غسالات-ونشافات-تجارية-في-دب2025-10-13 21:30:14.docx",
+      "old_len": 23022,
+      "new_len": 20772,
+      "shortcodes": [],
+      "ok": true
+    }
+  ],
+  "live_verified": true
+}
