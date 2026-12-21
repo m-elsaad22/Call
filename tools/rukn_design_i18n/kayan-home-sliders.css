@@ -1,0 +1,79 @@
+/* Homepage card rows become horizontal sliders. Each section keeps its own chrome. */
+.rukn-hs{min-width:0;width:100%}
+.rukn-hs-view{overflow:hidden;position:relative;width:100%;padding:8px 2px 10px}
+.rukn-hs-track{display:flex!important;flex-wrap:nowrap!important;align-items:stretch;gap:0!important;grid-template-columns:none!important;transition:transform .55s cubic-bezier(.4,0,.2,1);will-change:transform}
+.rukn-hs-track > *{box-sizing:border-box;height:auto}
+.rukn-hs-nav{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.rukn-hs-nav[hidden]{display:none!important}
+.rukn-hs-btn{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(10,31,78,.16);background:#fff;color:#0A1F4E;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.rukn-hs-btn:hover{background:#0A1F4E;color:#fff;border-color:transparent}
+
+/* Benefits: square gold controls and a gold rule above the cards */
+.rukn-hs-view-benefits{padding-top:8px;border-top:3px solid #C9A227}
+.rukn-hs-nav-benefits .rukn-hs-btn{border-radius:10px;background:#0A1F4E;color:#fff;border-color:#0A1F4E}
+.rukn-hs-nav-benefits .rukn-hs-btn:hover{background:#C9A227;border-color:#C9A227;color:#0A1F4E}
+.rukn-hs-benefits > .feat{border-radius:18px;box-shadow:0 10px 24px rgba(10,31,78,.06)}
+
+/* Services: pill controls and a tinted stage */
+.rukn-hs-view-services{background:linear-gradient(180deg,#f4f8fd,#fff);border-radius:22px;padding:16px}
+.rukn-hs-nav-services .rukn-hs-btn{width:auto;padding:0 18px;border-radius:999px;background:#12356f;color:#fff;border-color:#12356f}
+.rukn-hs-services > .svc{background:#fff}
+
+/* Knowledge hub: compact cards and teal controls */
+.rukn-hs-view-hub{border-block:1px solid rgba(46,157,247,.25);padding:12px 0}
+.rukn-hs-nav-hub{gap:6px}
+.rukn-hs-nav-hub .rukn-hs-btn{width:38px;height:38px;border-radius:8px;background:rgba(46,157,247,.12);color:#0e7490;border-color:transparent}
+.rukn-hs-hub > .hub{min-height:100%}
+
+/* Team: circular outline controls */
+.rukn-hs-nav-team .rukn-hs-btn{border-radius:50%;border-width:2px;border-color:#2E9DF7;color:#1d6fb8;background:transparent}
+.rukn-hs-team > .tcard{background:linear-gradient(180deg,#fff,#f7fbff)}
+
+/* Cities: cards sit on a pale map panel */
+.rukn-hs-view-cities{background:#f3f7fb;border-radius:20px;padding:14px}
+.rukn-hs-nav-cities .rukn-hs-btn{border-radius:12px 4px;background:#fff}
+.rukn-hs-cities > .acard{box-shadow:0 6px 16px rgba(10,31,78,.05)}
+
+/* Blog: text-like controls under editorial cards */
+.rukn-hs-nav-blog{justify-content:flex-start}
+.rukn-hs-nav-blog .rukn-hs-btn{width:auto;min-width:44px;height:44px;padding:8px 10px;border:0;border-radius:0;background:transparent;border-bottom:2px solid #0A1F4E}
+.rukn-hs-blog > .post{border-radius:8px}
+
+/* Cases: one or two wide story cards, dark controls */
+.rukn-hs-view-cases{padding:6px}
+.rukn-hs-nav-cases .rukn-hs-btn{background:#0A1F4E;color:#fff;border-color:#0A1F4E;border-radius:4px}
+.rukn-hs-cases > .cs{box-shadow:0 12px 28px rgba(10,31,78,.08)}
+
+/* Works: photo cards with a soft shadow stage */
+.rukn-hs-view-works{padding:8px 4px 4px}
+.rukn-hs-nav-works .rukn-hs-btn{border-radius:50%;box-shadow:0 6px 16px rgba(10,31,78,.12)}
+.rukn-hs-works > .proj{background:#fff}
+
+/* Certificates: dashed gold frame */
+.rukn-hs-view-certs{border:1.5px dashed #C9A227;border-radius:18px;padding:14px;background:#fffdf6}
+.rukn-hs-nav-certs .rukn-hs-btn{border-color:#C9A227;color:#8a6d12}
+.rukn-hs-certs > .cert{background:#fff}
+
+/* Prices: filled navy controls */
+.rukn-hs-view-price{background:#f8fafc;border-radius:18px;padding:12px}
+.rukn-hs-nav-price .rukn-hs-btn{background:#0A1F4E;color:#fff;border-radius:999px}
+.rukn-hs-price > .pcard.is-active{outline:2px solid #C9A227}
+
+/* Before/after: one wide result at a time, side arrows */
+.rukn-hs-view-results{padding:0 8px}
+.rukn-hs-nav-results{margin-top:16px}
+.rukn-hs-nav-results .rukn-hs-btn{width:52px;height:52px;background:#12356f;color:#fff;border:0}
+.rukn-hs-results > .ba{min-width:0}
+
+/* Stats: compact number cards, small square controls */
+.rukn-hs-nav-stats .rukn-hs-btn{width:36px;height:36px;border-radius:6px;background:#eef4fb}
+.rukn-hs-stats > .stat{border-radius:14px}
+
+@media (max-width:640px){
+  .rukn-hs-view-services,.rukn-hs-view-cities,.rukn-hs-view-price,.rukn-hs-view-certs{padding:10px}
+  .rukn-hs-nav{margin-top:16px}
+  .rukn-hs-btn{width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  .rukn-hs-track{transition:none}
+}
