@@ -7,6 +7,8 @@ Credentials via Application Passwords. Always send UA `RuknConnect/1.0`. Backup 
 - `wp_rest.py` — REST helper with backoff retries
 - `publish_seo_content.py` — initial Arabic SEO services/pages/posts
 - `publish_i18n_cities.py` — Polylang AR/EN separation, city pages, homepage fill, menus
+- `publish_ajman_exclusive.py` — exclusive Ajman pages, neighbourhood pages, service pages, and articles (AR + EN)
+- `ajman_exclusive_data.py`, `ajman_exclusive_services.py`, `ajman_exclusive_articles.py` — unique copy for each Ajman item
 - `verify_home_law_only.py` — smoke checks for law-only home
 
 ## Run
@@ -14,6 +16,7 @@ Credentials via Application Passwords. Always send UA `RuknConnect/1.0`. Backup 
 ```bash
 cd tools/lawyer-seo
 python3 publish_i18n_cities.py
+python3 publish_ajman_exclusive.py
 ```
 
 ## Notes
