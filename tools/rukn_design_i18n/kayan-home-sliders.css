@@ -1,9 +1,20 @@
 /* Homepage card rows become horizontal sliders. Each section keeps its own chrome. */
+body:has(.rukn-hs){--pad:56px}
+body:has(.rukn-hs) .shead{margin-bottom:28px}
+body:has(.rukn-hs) .-YC-WidgetType-rukn_finder{padding-bottom:40px}
+body:has(.rukn-hs) .areas{align-items:center}
+body:has(.rukn-hs) .why{align-items:stretch}
+.why > .rukn-hs{height:100%;display:flex;flex-direction:column}
+.why > .rukn-hs .rukn-hs-view{flex:1 1 auto;min-height:0;display:flex}
+.why > .rukn-hs .rukn-hs-track.rukn-hs-rows{height:100%}
 .rukn-hs{min-width:0;width:100%}
+.finder-result[hidden]{display:none!important}
+html[dir="ltr"] .finder .sel select{padding-left:44px;padding-right:36px}
+.rukn-hs-track.rukn-hs-rows{display:grid!important;grid-auto-flow:column;align-items:stretch}
 .rukn-hs-view{overflow:hidden;position:relative;width:100%;padding:8px 2px 10px}
 .rukn-hs-track{display:flex!important;flex-wrap:nowrap!important;align-items:stretch;gap:0!important;grid-template-columns:none!important;transition:transform .55s cubic-bezier(.4,0,.2,1);will-change:transform}
 .rukn-hs-track > *{box-sizing:border-box;height:auto}
-.rukn-hs-nav{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.rukn-hs-nav{display:flex;justify-content:center;gap:10px;margin-top:14px}
 .rukn-hs-nav[hidden]{display:none!important}
 .rukn-hs-btn{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(10,31,78,.16);background:#fff;color:#0A1F4E;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
 .rukn-hs-btn:hover{background:#0A1F4E;color:#fff;border-color:transparent}
@@ -12,7 +23,7 @@
 .rukn-hs-view-benefits{padding-top:8px;border-top:3px solid #C9A227}
 .rukn-hs-nav-benefits .rukn-hs-btn{border-radius:10px;background:#0A1F4E;color:#fff;border-color:#0A1F4E}
 .rukn-hs-nav-benefits .rukn-hs-btn:hover{background:#C9A227;border-color:#C9A227;color:#0A1F4E}
-.rukn-hs-benefits > .feat{border-radius:18px;box-shadow:0 10px 24px rgba(10,31,78,.06)}
+.rukn-hs-benefits > .feat{border-radius:18px;box-shadow:0 10px 24px rgba(10,31,78,.06);height:100%;display:flex;flex-direction:column;justify-content:center}
 
 /* Services: pill controls and a tinted stage */
 .rukn-hs-view-services{background:linear-gradient(180deg,#f4f8fd,#fff);border-radius:22px;padding:16px}
@@ -33,6 +44,10 @@
 .rukn-hs-view-cities{background:#f3f7fb;border-radius:20px;padding:14px}
 .rukn-hs-nav-cities .rukn-hs-btn{border-radius:12px 4px;background:#fff}
 .rukn-hs-cities > .acard{box-shadow:0 6px 16px rgba(10,31,78,.05)}
+@media (min-width:641px){
+  .rukn-hs-cities > .acard{min-height:184px;display:flex;flex-direction:column;justify-content:center}
+}
+.rukn-hs-track.rukn-hs-certs{align-items:start}
 
 /* Blog: text-like controls under editorial cards */
 .rukn-hs-nav-blog{justify-content:flex-start}
@@ -69,9 +84,15 @@
 .rukn-hs-nav-stats .rukn-hs-btn{width:36px;height:36px;border-radius:6px;background:#eef4fb}
 .rukn-hs-stats > .stat{border-radius:14px}
 
+@media (max-width:1024px){
+  body:has(.rukn-hs){--pad:44px}
+  body:has(.rukn-hs) .shead{margin-bottom:22px}
+}
 @media (max-width:640px){
+  body:has(.rukn-hs){--pad:36px}
+  body:has(.rukn-hs) .shead{margin-bottom:18px}
   .rukn-hs-view-services,.rukn-hs-view-cities,.rukn-hs-view-price,.rukn-hs-view-certs{padding:10px}
-  .rukn-hs-nav{margin-top:16px}
+  .rukn-hs-nav{margin-top:12px}
   .rukn-hs-btn{width:42px;height:42px}
 }
 @media (prefers-reduced-motion:reduce){
