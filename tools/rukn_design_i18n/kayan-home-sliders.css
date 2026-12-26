@@ -10,6 +10,11 @@ body:has(.rukn-hs-cities) .areas{grid-template-columns:minmax(0,1fr);align-items
 html[dir="ltr"] .finder .sel select{padding-left:44px;padding-right:36px}
 
 .-YC-WidgetType-category:has(.rukn-hs-services){background:#071533}
+.-YC-WidgetType-category:has(.rukn-hs-services) .shead h2,
+.-YC-WidgetType-category:has(.rukn-hs-services) .shead p{color:#fff;-webkit-text-fill-color:#fff}
+.-YC-WidgetType-category:has(.rukn-hs-services) .shead h2 span{background:none;-webkit-text-fill-color:#7ec8ff;color:#7ec8ff}
+.-YC-WidgetType-category:has(.rukn-hs-services) .shead .tag{color:#d7ecfd;background:rgba(46,157,247,.22)}
+.-YC-WidgetType-category:has(.rukn-hs-services) .shead p{color:rgba(255,255,255,.82);-webkit-text-fill-color:rgba(255,255,255,.82)}
 .-YC-WidgetType-benefits:has(.rukn-hs-benefits){background:#f4f7fb}
 .-YC-WidgetType-rukn_hub:has(.rukn-hs-hub){background:#eef5fc}
 .-YC-WidgetType-rukn_team:has(.rukn-hs-team){background:#071533}
@@ -27,9 +32,12 @@ html[dir="ltr"] .finder .sel select{padding-left:44px;padding-right:36px}
 .-YC-WidgetType-rukn_certs:has(.rukn-hs-certs) .shead p,
 .-YC-WidgetType-rukn_certs:has(.rukn-hs-certs) .shead .tag{color:#fff}
 .-YC-WidgetType-price:has(.rukn-hs-price){background:#071533}
+.-YC-WidgetType-price:has(.rukn-hs-price) .wrap.kayan-price-booking,
+.-YC-WidgetType-price:has(.rukn-hs-price) .wrap{background:#fff}
 .-YC-WidgetType-price:has(.rukn-hs-price) .shead h2,
-.-YC-WidgetType-price:has(.rukn-hs-price) .shead p,
-.-YC-WidgetType-price:has(.rukn-hs-price) .shead .tag{color:#fff}
+.-YC-WidgetType-price:has(.rukn-hs-price) .shead p{color:#0A1F4E;-webkit-text-fill-color:#0A1F4E}
+.-YC-WidgetType-price:has(.rukn-hs-price) .shead h2 span{background:linear-gradient(135deg,#0A1F4E,#1d7fd4);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.-YC-WidgetType-price:has(.rukn-hs-price) .shead .tag{color:#1d7fd4;background:rgba(46,157,247,.12)}
 .-YC-WidgetType-rukn_results:has(.rukn-hs-results){background:#071533;color:#fff}
 .-YC-WidgetType-rukn_results:has(.rukn-hs-results) .shead h2,
 .-YC-WidgetType-rukn_results:has(.rukn-hs-results) .shead p,
@@ -196,7 +204,8 @@ html[dir="ltr"] .finder .sel select{padding-left:44px;padding-right:36px}
 .rukn-hs-blog .post .bov{position:absolute;inset:auto 0 0;padding:72px 22px 18px;background:linear-gradient(180deg,transparent,rgba(5,11,24,.94));color:#fff}
 .rukn-hs-blog .post .bov h3,.rukn-hs-blog .post .bov p,.rukn-hs-blog .post .bov a{color:#fff;margin:0}
 .rukn-hs-blog .post .bov h3{font-size:22px;line-height:1.4;margin-bottom:8px;display:block;overflow:visible;-webkit-line-clamp:unset;line-clamp:unset}
-.rukn-hs-blog .post .bov p{font-size:13px;line-height:1.65}
+.rukn-hs-blog .post .bov p{font-size:13px;line-height:1.55}
+.rukn-hs-blog .post.is-hs-on .bov p{display:-webkit-box!important;-webkit-box-orient:vertical;overflow:hidden!important;-webkit-line-clamp:3;line-clamp:3;max-height:4.7em}
 .rukn-hs-blog .post .post-cat{position:absolute;top:16px;inset-inline-start:16px;background:#C9A227;color:#0A1F4E;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:800;max-width:calc(100% - 32px)}
 .rukn-hs-blog .post.is-hs-on{box-shadow:0 0 0 3px #fff,0 0 0 7px #C9A227,0 24px 42px rgba(0,0,0,.42)}
 .rukn-hs-blog .post:not(.is-hs-on){filter:brightness(.78)}
@@ -247,6 +256,8 @@ html[dir="ltr"] .finder .sel select{padding-left:44px;padding-right:36px}
 .rukn-hs-results .ba:not(.is-hs-on) .ba-info small{display:none}
 .rukn-hs-results .ba:not(.is-hs-on) .ba-info{padding:12px 12px 14px;min-height:52px}
 .rukn-hs-results .ba-info{color:#0A1F4E;padding:14px 16px 16px}
+.rukn-hs-results .ba-label{white-space:nowrap;line-height:1.2}
+.rukn-hs-results .ba:not(.is-hs-on) .ba-label{font-size:11px;padding:4px 7px}
 .rukn-hs-results .ba-img{display:grid!important;align-items:end;justify-items:stretch;padding:14px;box-sizing:border-box}
 .rukn-hs-results .ba-img > span{max-width:calc(50% - 10px);box-sizing:border-box;font-size:12px;line-height:1.35;text-align:center;background:rgba(7,21,51,.78);color:#fff;border-radius:14px;padding:6px 8px}
 .rukn-hs-results .ba:not(.is-hs-on) .ba-img > span{font-size:11px;padding:5px 6px}
@@ -257,7 +268,7 @@ html[dir="ltr"] .finder .sel select{padding-left:44px;padding-right:36px}
 .rukn-hs-results .rukn-hs-count{color:#fff}
 
 /* 11. Prices — packages on an illuminated shelf */
-.rukn-hs.rukn-hs-price{padding:18px 8px 12px;border-radius:28px;background:#0b1733;box-shadow:inset 0 0 0 1px rgba(201,162,39,.35)}
+.rukn-hs.rukn-hs-price{padding:36px 8px 12px;border-radius:28px;background:#0b1733;box-shadow:inset 0 0 0 1px rgba(201,162,39,.35)}
 .rukn-hs-price .rukn-hs-clip{background:linear-gradient(180deg,#12264d,#0b1733)}
 .rukn-hs-price .rukn-hs-view:after{content:"";position:absolute;left:10%;right:10%;bottom:28px;height:12px;border-radius:99px;background:linear-gradient(90deg,transparent,#C9A227 16%,#2E9DF7 50%,#C9A227 84%,transparent);box-shadow:0 0 28px rgba(46,157,247,.7),0 10px 18px rgba(201,162,39,.28);pointer-events:none;z-index:1}
 .rukn-hs-price .pcard,.rukn-hs-price .pcard.is-active{border-radius:22px;background:#fff!important;box-shadow:0 16px 30px rgba(0,0,0,.26);color:#0A1F4E;min-height:240px;padding:22px 18px}
@@ -291,7 +302,9 @@ html[dir="ltr"] .finder .sel select{padding-left:44px;padding-right:36px}
   .rukn-hs-results .ba-stage{min-height:250px}
   .rukn-hs-results .ba.is-hs-on .ba-img > span{font-size:11px;padding:5px 7px;max-width:calc(50% - 8px)}
   .rukn-hs-blog .post.is-hs-on .bov h3{font-size:17px;line-height:1.45;max-height:none;overflow:visible}
-  .rukn-hs-blog .post.is-hs-on .bov p{max-height:none;overflow:visible}
+  .rukn-hs-blog .post.is-hs-on .post-img{height:276px}
+  .rukn-hs-blog .post.is-hs-on .bov{padding:48px 16px 18px}
+  .rukn-hs-blog .post.is-hs-on .bov p{display:-webkit-box!important;-webkit-box-orient:vertical;overflow:hidden!important;-webkit-line-clamp:3;line-clamp:3;max-height:4.7em}
   .rukn-hs.rukn-hs-services,.rukn-hs.rukn-hs-blog,.rukn-hs.rukn-hs-price,.rukn-hs.rukn-hs-hub,.rukn-hs.rukn-hs-cities,.rukn-hs.rukn-hs-team,.rukn-hs.rukn-hs-results,.rukn-hs.rukn-hs-cases{border-radius:22px;padding:14px 4px 8px}
   .rukn-hs-dots{flex-wrap:nowrap;gap:5px;max-width:none}
   .rukn-hs-dot{width:7px;height:7px}

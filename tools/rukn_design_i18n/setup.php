@@ -284,8 +284,8 @@ if ( ! function_exists( 'kayan_i18n_enqueue_assets' ) ) {
 		wp_enqueue_style( 'kayan-locale', $css, array(), '1.4.63' );
 		$hs_css = get_template_directory_uri() . '/components/packs/kayan-i18n/assets/kayan-home-sliders.css';
 		$hs_js  = get_template_directory_uri() . '/components/packs/kayan-i18n/assets/kayan-home-sliders.js';
-		wp_enqueue_style( 'kayan-home-sliders', $hs_css, array( 'kayan-locale' ), '1.9.9' );
-		wp_enqueue_script( 'kayan-home-sliders', $hs_js, array(), '1.9.9', true );
+		wp_enqueue_style( 'kayan-home-sliders', $hs_css, array( 'kayan-locale' ), '1.9.11' );
+		wp_enqueue_script( 'kayan-home-sliders', $hs_js, array(), '1.9.11', true );
 	}
 }
 add_action( 'wp_enqueue_scripts', 'kayan_i18n_enqueue_assets', 6 );

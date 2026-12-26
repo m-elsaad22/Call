@@ -303,13 +303,13 @@
           width = d === 0 ? shelf.active : shelf.side;
           x = d === 0 ? 0 : side * shelf.shift;
           scale = d === 0 ? 1 : 0.98;
-          y = d === 0 ? -8 : 14;
+          y = d === 0 ? -4 : 14;
         } else {
           var shelfRow = fitSym(viewW, Math.min(380, Math.round(viewW * 0.3)), Math.min(270, Math.round(viewW * 0.21)), 0, 24);
           width = d === 0 ? shelfRow.active : shelfRow.near;
           x = side * (d === 0 ? 0 : shelfRow.shiftNear);
-          scale = d === 0 ? 1.04 : 0.92;
-          y = d === 0 ? -28 : 8;
+          scale = d === 0 ? 1.02 : 0.92;
+          y = d === 0 ? -8 : 10;
         }
       } else if (cfg.mode === "band") {
         if (spec.compact) {
@@ -479,15 +479,15 @@
       if (cfg.mode === "stack") extra = spec.compact ? 64 : 92;
       else if (cfg.mode === "arch") extra = spec.compact ? 52 : 78;
       else if (cfg.mode === "cover") extra = spec.compact ? 48 : 64;
-      else if (cfg.mode === "cinema") extra = spec.compact ? 64 : 96;
-      else if (cfg.mode === "shelf") extra = spec.compact ? 70 : 86;
+      else if (cfg.mode === "cinema") extra = spec.compact ? 78 : 96;
+      else if (cfg.mode === "shelf") extra = spec.compact ? 78 : 98;
       else if (cfg.mode === "fan") extra = spec.compact ? 64 : 98;
       else if (cfg.mode === "deck" || cfg.mode === "band" || cfg.mode === "peek" || cfg.mode === "story" || cfg.mode === "compare") extra = spec.compact ? 56 : 84;
       cards.forEach(function (card, i) {
         var d = signedDist(i, idx, cards.length, wrap);
         card.style.position = "absolute";
         card.style.left = "50%";
-        card.style.top = (cfg.mode === "stack" ? 8 : cfg.mode === "arch" ? 22 : cfg.mode === "shelf" ? 22 : 20) + "px";
+        card.style.top = (cfg.mode === "stack" ? 8 : cfg.mode === "arch" ? 22 : cfg.mode === "shelf" ? 42 : 20) + "px";
         card.style.margin = "0";
         card.style.flex = "none";
         place(card, d, spec, viewW);
